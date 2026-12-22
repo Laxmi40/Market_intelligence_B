@@ -1,0 +1,523 @@
+sale_id,season,farmer_id,district,altitude_m,orchard_ha,cooperative_member,production_kg,variety,grade,harvest_date,sale_date,days_harvest_to_sale,sold_early,early_sale_reason,buyer_type,destination,knew_wholesale_price,info_channel,storage_type,storage_days,quantity_kg,quantity_lost_kg,quantity_sold_kg,farm_gate_price_npr_kg,wholesale_price_npr_kg,revenue_npr,transport_cost_npr,packaging_cost_npr,commission_npr,storage_cost_npr,net_return_npr,net_return_per_kg
+S0001,2023,A59,Mustang,2825,0.9,no,12034,Golden Delicious,B,2023-08-21,2023-08-21,0,yes,debt repayment,local trader,farm gate,no,none,none,0,4002,113,3889,39.6,71.2,154004.0,0,0,0,0,154004.0,39.6
+S0002,2023,A18,Mustang,2878,0.2,no,1800,Golden Delicious,C,2023-08-22,2023-08-24,2,yes,trader came to farm,local trader,farm gate,no,none,none,0,471,25,446,29.1,51.3,12979.0,0,0,0,0,12979.0,29.1
+S0003,2023,A05,Mustang,2716,1.05,no,14492,Fuji,C,2023-08-25,2023-08-25,0,yes,needed cash,local trader,farm gate,no,trader,none,0,5797,242,5555,33.7,63.1,187204.0,0,0,0,0,187204.0,33.7
+S0004,2023,A59,Mustang,2825,0.9,no,12034,Local,C,2023-08-21,2023-08-25,4,yes,needed cash,local trader,farm gate,no,none,none,0,4257,158,4099,24.7,40.9,101245.0,0,0,0,0,101245.0,24.7
+S0005,2023,A18,Mustang,2878,0.2,no,1800,Red Delicious,A,2023-08-22,2023-08-26,4,yes,fear of price fall,local trader,farm gate,no,none,none,0,724,35,689,54.7,93.8,37688.0,0,0,0,0,37688.0,54.7
+S0006,2023,A21,Mustang,2751,0.36,no,4346,Golden Delicious,B,2023-08-24,2023-08-27,3,yes,no storage,local trader,farm gate,yes,cooperative notice,none,0,2306,49,2257,42.9,74.1,96825.0,0,0,0,0,96825.0,42.9
+S0007,2023,A21,Mustang,2751,0.36,no,4346,Local,A,2023-08-24,2023-08-27,3,yes,no storage,local trader,farm gate,yes,cooperative notice,none,0,2040,59,1981,43.2,70.8,85579.0,0,0,0,0,85579.0,43.2
+S0008,2023,A49,Mustang,2739,0.3,no,3020,Golden Delicious,C,2023-08-25,2023-08-28,3,yes,debt repayment,local trader,farm gate,no,trader,none,0,1066,24,1042,30.9,57.2,32198.0,0,0,0,0,32198.0,30.9
+S0009,2023,A53,Mustang,2640,0.24,no,2293,Red Delicious,B,2023-08-27,2023-08-28,1,yes,fear of price fall,local trader,farm gate,no,none,none,0,1090,34,1056,47.5,77.1,50160.0,0,0,0,0,50160.0,47.5
+S0010,2023,A05,Mustang,2716,1.05,no,14492,Fuji,C,2023-08-25,2023-08-29,4,yes,fear of price fall,local trader,farm gate,no,trader,none,0,8695,360,8335,40.2,68.3,335067.0,0,0,0,0,335067.0,40.2
+S0011,2023,A37,Mustang,2850,0.93,no,12008,Red Delicious,B,2023-08-25,2023-08-29,4,yes,no storage,local trader,farm gate,yes,phone call,none,0,2535,129,2406,55.3,87.3,133052.0,0,0,0,0,133052.0,55.3
+S0012,2023,A07,Mustang,2694,0.48,no,6015,Fuji,B,2023-08-20,2023-08-30,10,no,,local trader,farm gate,yes,phone call,traditional,10,1867,123,1744,58.6,88.8,102198.0,0,0,0,560,101638.0,58.3
+S0013,2023,A16,Mustang,2994,0.57,yes,6393,Fuji,A,2023-08-24,2023-08-30,6,yes,fear of price fall,retailer,district market,no,trader,none,0,2105,123,1982,108.8,120.1,215642.0,4066,6866,0,0,204710.0,103.3
+S0014,2023,A60,Mustang,2681,0.37,no,4297,Fuji,B,2023-08-30,2023-08-30,0,yes,fear of price fall,local trader,farm gate,yes,phone call,none,0,1614,39,1575,52.8,94.3,83160.0,0,0,0,0,83160.0,52.8
+S0015,2023,A30,Mustang,2653,0.82,no,7677,Golden Delicious,B,2023-08-30,2023-08-31,1,yes,debt repayment,local trader,farm gate,no,neighbour,none,0,2246,69,2177,46.1,76.0,100360.0,0,0,0,0,100360.0,46.1
+S0016,2023,A31,Mustang,2622,0.32,no,4173,Red Delicious,B,2023-08-29,2023-08-31,2,yes,needed cash,local trader,farm gate,no,trader,none,0,1332,29,1303,429.0,81.7,55899.0,0,0,0,0,55899.0,42.9
+S0017,2023,A23,Mustang,2723,0.4,yes,4420,Red Delicious,A,2023-08-29,2023-09-01,3,yes,debt repayment,cooperative,Pokhara wholesale,yes,SMS,none,0,1592,122,1470,74.9,92.5,110103.0,19280,4006,7154,0,79663.0,54.2
+S0018,2023,A30,Mustang,2653,0.82,no,7677,Golden Delicious,A,2023-08-30,2023-09-01,2,yes,needed cash,local trader,farm gate,no,neighbour,none,0,2055,89,1966,45.7,78.3,89846.0,0,0,0,0,89846.0,45.7
+S0019,2023,A31,Mustang,2622,0.32,no,4173,Fuji,B,2023-08-29,2023-09-01,3,yes,no storage,local trader,farm gate,no,trader,none,0,845,17,828,45.0,88.7,37260.0,0,0,0,0,37260.0,45.0
+S0020,2023,A36,Mustang,2726,0.54,no,6717,Red Delicious,A,2023-08-27,2023-09-01,5,yes,trader came to farm,local trader,farm gate,no,none,none,0,2615,122,2493,52.9,90.8,131880.0,0,0,0,0,131880.0,52.9
+S0021,2023,A01,Mustang,2935,0.4,no,5302,Golden Delicious,B,2023-08-30,2023-09-02,3,yes,needed cash,local trader,farm gate,yes,cooperative notice,none,0,2603,132,2471,41.5,65.7,102546.0,0,0,0,0,102546.0,41.5
+S0022,2023,A06,Mustang,2684,0.27,no,2674,Red Delicious,B,2023-08-30,2023-09-02,3,yes,needed cash,local trader,farm gate,no,trader,none,0,1139,52,1087,40.1,70.4,43589.0,0,0,0,0,43589.0,40.1
+S0023,2023,A30,Mustang,2653,0.82,no,7677,Fuji,B,2023-08-30,2023-09-02,3,yes,no storage,wholesaler,Kathmandu wholesale,no,neighbour,none,0,1863,101,1762,72.8,81.4,128274.0,34908,7406,8138,0,77822.0,44.2
+S0024,2023,A30,Mustang,2653,0.82,no,7677,Fuji,B,2023-08-30,2023-09-02,3,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,1513,37,1476,48.5,90.4,71586.0,0,0,0,0,71586.0,48.5
+S0025,2023,A31,Mustang,2622,0.32,no,4173,Golden Delicious,B,2023-08-29,2023-09-02,4,yes,trader came to farm,local trader,farm gate,no,trader,none,0,934,53,881,40.6,67.8,35769.0,0,0,0,0,35769.0,40.6
+S0026,2023,A36,Mustang,2726,0.54,no,6717,Red Delicious,B,2023-08-27,2023-09-02,6,yes,debt repayment,wholesaler,Kathmandu wholesale,no,none,none,0,1887,147,1740,55.9,75.1,97266.0,31492,7244,6329,0,52201.0,30.0
+S0027,2023,A01,Mustang,2935,0.4,no,5302,Fuji,C,2023-08-30,2023-09-03,4,yes,trader came to farm,local trader,farm gate,yes,cooperative notice,none,0,2699,112,2587,36.1,64.9,93391.0,0,0,0,0,93391.0,36.1
+S0028,2023,A09,Mustang,2714,0.45,no,5258,Local,A,2023-08-31,2023-09-03,3,yes,debt repayment,local trader,farm gate,no,neighbour,none,0,3380,148,3232,41.2,74.1,133158.0,0,0,0,0,133158.0,41.2
+S0029,2023,A23,Mustang,2723,0.4,yes,4420,Golden Delicious,B,2023-08-29,2023-09-03,5,yes,no storage,local trader,farm gate,yes,SMS,none,0,912,21,891,48.0,72.1,42768.0,0,0,0,0,42768.0,48.0
+S0030,2023,A37,Mustang,2850,0.93,no,12008,Fuji,C,2023-08-25,2023-09-03,9,no,,retailer,district market,yes,phone call,none,0,2544,150,2394,61.4,60.0,146992.0,4761,7033,0,0,135198.0,56.5
+S0031,2023,A07,Mustang,2694,0.48,no,6015,Local,A,2023-08-20,2023-09-04,15,no,,local trader,farm gate,yes,phone call,traditional,15,1579,152,1427,46.0,68.9,65642.0,0,0,0,711,64931.0,45.5
+S0032,2023,A09,Mustang,2714,0.45,no,5258,Local,C,2023-08-31,2023-09-05,5,yes,fear of price fall,local trader,farm gate,no,neighbour,none,0,1878,99,1779,25.1,41.3,44653.0,0,0,0,0,44653.0,25.1
+S0033,2023,A19,Mustang,2666,0.55,no,7552,Fuji,B,2023-09-05,2023-09-05,0,yes,no storage,local trader,farm gate,yes,SMS,none,0,1852,39,1813,65.6,88.6,118933.0,0,0,0,0,118933.0,65.6
+S0034,2023,A55,Mustang,2634,0.53,no,5081,Golden Delicious,C,2023-09-02,2023-09-05,3,yes,needed cash,local trader,farm gate,no,trader,none,0,1946,47,1899,28.8,47.2,54691.0,0,0,0,0,54691.0,28.8
+S0035,2023,A16,Mustang,2994,0.57,yes,6393,Local,C,2023-08-24,2023-09-06,13,no,,cooperative,Pokhara wholesale,no,trader,none,0,2670,157,2513,38.6,42.7,97002.0,34373,7912,6184,0,48533.0,19.3
+S0036,2023,A23,Mustang,2723,0.4,yes,4420,Local,C,2023-08-29,2023-09-06,8,no,,wholesaler,Kathmandu wholesale,yes,SMS,none,0,982,88,894,40.7,43.1,36386.0,18603,2558,2398,0,12827.0,14.3
+S0037,2023,A24,Mustang,2614,0.67,no,8191,Local,A,2023-09-01,2023-09-06,5,yes,trader came to farm,local trader,farm gate,no,none,none,0,2478,138,2340,40.1,71.6,93834.0,0,0,0,0,93834.0,40.1
+S0038,2023,A34,Jumla,2862,0.62,no,7319,Golden Delicious,B,2023-09-05,2023-09-06,1,yes,no storage,local trader,farm gate,yes,cooperative notice,none,0,2669,112,2557,37.2,64.5,95120.0,0,0,0,0,95120.0,37.2
+S0039,2023,A53,Mustang,2640,0.24,no,2293,Red Delicious,C,2023-08-27,2023-09-06,10,no,,local trader,farm gate,no,none,none,0,1203,49,1154,35.5,54.3,40967.0,0,0,0,0,40967.0,35.5
+S0040,2023,A55,Mustang,2634,0.53,no,5081,Golden Delicious,B,2023-09-02,2023-09-06,4,yes,needed cash,local trader,farm gate,no,trader,none,0,1887,59,1828,37.8,68.7,69098.0,0,0,0,0,69098.0,37.8
+S0041,2023,A19,Mustang,2666,0.55,no,7552,Fuji,A,2023-09-05,2023-09-07,2,yes,no storage,local trader,farm gate,yes,SMS,none,0,2200,101,2099,59.3,99.7,124471.0,0,0,0,0,124471.0,59.3
+S0042,2023,A25,Jumla,2300,0.55,no,5241,Fuji,B,2023-09-05,2023-09-07,2,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1169,44,1125,48.0,83.1,54000.0,0,0,0,0,54000.0,48.0
+S0043,2023,A55,Mustang,2634,0.53,no,5081,Red Delicious,B,2023-09-02,2023-09-07,5,yes,no storage,direct consumer,district market,no,trader,none,0,1248,92,1156,82.2,71.5,95023.0,2658,4179,0,0,88186.0,76.3
+S0044,2023,A25,Jumla,2300,0.55,no,5241,Local,A,2023-09-05,2023-09-08,3,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1101,64,1037,39.3,68.9,40754.0,0,0,0,0,40754.0,39.3
+S0045,2023,A25,Jumla,2300,0.55,no,5241,Local,B,2023-09-05,2023-09-09,4,yes,debt repayment,local trader,farm gate,no,neighbour,none,0,1243,74,1169,35.4,58.0,41383.0,0,0,0,0,41383.0,35.4
+S0046,2023,A34,Jumla,2862,0.62,no,7319,Red Delicious,B,2023-09-05,2023-09-09,4,yes,trader came to farm,local trader,farm gate,yes,cooperative notice,none,0,4650,238,4412,53.2,81.6,234718.0,0,0,0,0,234718.0,53.2
+S0047,2023,A37,Mustang,2850,0.93,no,12008,Local,A,2023-08-25,2023-09-09,15,no,,wholesaler,Pokhara wholesale,yes,phone call,none,0,3840,297,3543,58.5,71.2,207266.0,45578,14256,13478,0,133954.0,37.8
+S0048,2023,A49,Mustang,2739,0.3,no,3020,Fuji,C,2023-08-25,2023-09-09,15,no,,local trader,farm gate,no,trader,none,0,727,39,688,36.8,62.7,25318.0,0,0,0,0,25318.0,36.8
+S0049,2023,A19,Mustang,2666,0.55,no,7552,Red Delicious,A,2023-09-05,2023-09-10,5,yes,trader came to farm,local trader,farm gate,yes,SMS,none,0,1418,84,1334,57.5,89.7,76705.0,0,0,0,0,76705.0,57.5
+S0050,2023,A32,Jumla,2743,1.21,no,13790,Fuji,B,2023-09-07,2023-09-10,3,yes,no storage,local trader,farm gate,no,neighbour,none,0,5582,115,5467,51.7,85.6,282644.0,0,0,0,0,282644.0,51.7
+S0051,2023,A06,Mustang,2684,0.27,no,2674,Golden Delicious,B,2023-08-30,2023-09-11,12,no,,wholesaler,district market,no,trader,none,0,1535,117,1418,51.2,66.9,72602.0,2933,5682,0,0,63987.0,45.1
+S0052,2023,A20,Manang,3290,0.37,no,4319,Fuji,A,2023-09-11,2023-09-11,0,yes,fear of price fall,local trader,farm gate,yes,cooperative notice,none,0,2546,98,2448,63.7,98.9,155938.0,0,0,0,0,155938.0,63.7
+S0053,2023,A27,Jumla,2400,0.47,yes,6560,Local,B,2023-09-09,2023-09-11,2,yes,trader came to farm,cooperative,Pokhara wholesale,no,trader,none,0,1805,135,1670,53.5,61.1,89345.0,36148,5146,5794,0,42257.0,25.3
+S0054,2023,A56,Mustang,2841,0.37,yes,4186,Golden Delicious,C,2023-09-07,2023-09-11,4,yes,needed cash,local trader,farm gate,yes,cooperative notice,none,0,1875,92,1783,34.5,52.4,61514.0,0,0,0,0,61514.0,34.5
+S0055,2023,A37,Mustang,2850,0.93,no,12008,Golden Delicious,A,2023-08-25,2023-09-12,18,no,,local trader,farm gate,yes,phone call,none,0,3089,95,2994,53.8,87.5,161077.0,0,0,0,0,161077.0,53.8
+S0056,2023,A44,Mustang,2704,0.78,no,9266,Golden Delicious,A,2023-09-07,2023-09-12,5,yes,needed cash,local trader,farm gate,no,neighbour,none,0,5385,169,5216,53.8,88.5,280621.0,0,0,0,0,280621.0,53.8
+S0057,2023,A48,Jumla,2451,0.48,no,4436,Local,B,2023-09-10,2023-09-13,3,yes,no storage,local trader,farm gate,yes,cooperative notice,none,0,1721,80,1641,32.4,50.5,53168.0,0,0,0,0,53168.0,32.4
+S0058,2023,A23,Mustang,2723,0.4,yes,4420,Local,A,2023-08-29,2023-09-14,16,no,,wholesaler,Kathmandu wholesale,yes,SMS,none,0,934,50,884,58.4,69.2,51626.0,17256,3161,3273,0,27936.0,31.6
+S0059,2023,A07,Mustang,2694,0.48,no,6015,Fuji,A,2023-08-20,2023-09-15,26,no,,retailer,district market,yes,phone call,none,0,2569,208,2361,97.2,110.1,229489.0,4650,8596,0,0,216243.0,91.6
+S0060,2023,A41,Jumla,2382,0.26,no,3568,Fuji,A,2023-09-13,2023-09-15,2,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1462,86,1376,59.2,108.5,81459.0,0,0,0,0,81459.0,59.2
+S0061,2023,A41,Jumla,2382,0.26,no,3568,Fuji,C,2023-09-13,2023-09-15,2,yes,no storage,local trader,farm gate,no,neighbour,none,0,2106,120,1986,36.3,61.5,72092.0,0,0,0,0,72092.0,36.3
+S0062,2023,A46,Jumla,2813,0.63,no,7108,Fuji,B,2023-09-15,2023-09-15,0,yes,needed cash,local trader,farm gate,no,none,none,0,4073,95,3978,50.9,81.5,202480.0,0,0,0,0,202480.0,50.9
+S0063,2023,A12,Jumla,2782,0.39,no,5120,Local,A,2023-09-13,2023-09-16,3,yes,no storage,local trader,farm gate,yes,cooperative notice,none,0,1439,30,1409,44.8,69.3,63123.0,0,0,0,0,63123.0,44.8
+S0064,2023,A27,Jumla,2400,0.47,yes,6560,Fuji,B,2023-09-09,2023-09-16,7,yes,debt repayment,local trader,farm gate,no,trader,none,0,2663,58,2605,53.1,84.9,138326.0,0,0,0,0,138326.0,53.1
+S0065,2023,A39,Jumla,2735,0.74,no,7895,Golden Delicious,B,2023-09-11,2023-09-16,5,yes,needed cash,local trader,farm gate,yes,SMS,none,0,2117,117,2000,41.1,68.8,82200.0,0,0,0,0,82200.0,41.1
+S0066,2023,A46,Jumla,2813,0.63,no,7108,Local,B,2023-09-15,2023-09-17,2,yes,no storage,local trader,farm gate,no,none,none,0,3035,70,2965,35.6,58.3,105554.0,0,0,0,0,105554.0,35.6
+S0067,2023,A08,Mustang,2644,0.7,no,8984,Red Delicious,B,2023-09-04,2023-09-18,14,no,,local trader,farm gate,no,neighbour,none,0,5204,170,5034,49.1,78.5,247169.0,0,0,0,0,247169.0,49.1
+S0068,2023,A14,Jumla,2826,0.37,no,4955,Red Delicious,A,2023-09-18,2023-09-18,0,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,2048,105,1943,48.1,86.2,93458.0,0,0,0,0,93458.0,48.1
+S0069,2023,A14,Jumla,2826,0.37,no,4955,Fuji,A,2023-09-18,2023-09-18,0,yes,no storage,local trader,farm gate,no,neighbour,none,0,1239,44,1195,59.9,96.8,71580.0,0,0,0,0,71580.0,59.9
+S0070,2023,A35,Manang,3494,1.5,yes,17870,Fuji,C,2023-09-14,2023-09-18,4,yes,debt repayment,cooperative,Pokhara wholesale,no,neighbour,none,0,6298,334,5964,55.5,64.1,331002.0,109316,23463,20972,0,177251.0,29.7
+S0071,2023,A13,Manang,3342,0.22,yes,2607,Golden Delicious,C,2023-09-13,2023-09-19,6,yes,no storage,cooperative,Kathmandu wholesale,no,trader,none,0,701,61,640,50.7,53.3,32448.0,16030,2122,2132,0,12164.0,19.0
+S0072,2023,A54,Mustang,2866,0.4,no,4517,Local,A,2023-09-04,2023-09-19,15,no,,retailer,district market,no,none,none,0,1580,85,1495,73.7,74.5,110182.0,3088,5704,0,0,101390.0,67.8
+S0073,2023,A33,Jumla,2899,0.23,no,3401,Golden Delicious,A,2023-09-15,2023-09-20,5,yes,trader came to farm,local trader,farm gate,yes,phone call,none,0,1326,44,1282,53.1,84.7,68074.0,0,0,0,0,68074.0,53.1
+S0074,2023,A47,Mustang,3088,0.35,yes,3865,Golden Delicious,B,2023-08-28,2023-09-20,23,no,,cooperative,Pokhara wholesale,no,trader,none,0,1240,92,1148,58.2,70.2,66814.0,14488,3933,4330,0,44063.0,38.4
+S0075,2023,A47,Mustang,3088,0.35,yes,3865,Local,B,2023-08-28,2023-09-20,23,no,,cooperative,Pokhara wholesale,no,trader,none,0,932,81,851,56.1,62.1,47741.0,10417,3504,3137,0,30683.0,36.1
+S0076,2023,A03,Jumla,2364,0.2,yes,2198,Fuji,B,2023-09-17,2023-09-21,4,yes,needed cash,local trader,farm gate,yes,cooperative notice,none,0,686,25,661,52.3,80.5,34570.0,0,0,0,0,34570.0,52.3
+S0077,2023,A11,Jumla,2543,0.22,no,2655,Fuji,B,2023-09-20,2023-09-21,1,yes,needed cash,local trader,farm gate,yes,cooperative notice,none,0,699,34,665,54.1,83.5,35976.0,0,0,0,0,35976.0,54.1
+S0078,2023,A15,Jumla,2466,0.75,yes,11160,Fuji,B,2023-09-21,2023-09-21,0,yes,needed cash,local trader,farm gate,no,none,none,0,3944,150,3794,48.8,89.5,185147.0,0,0,0,0,185147.0,48.8
+S0079,2023,A03,Jumla,2364,0.2,yes,2198,Fuji,B,2023-09-17,2023-09-22,5,yes,no storage,cooperative,Kathmandu wholesale,yes,cooperative notice,none,0,547,45,502,97.0,88.0,48694.0,13009,1931,3184,0,30570.0,60.9
+S0080,2023,A04,Jumla,2456,1.04,no,15446,Red Delicious,B,2023-09-21,2023-09-22,1,yes,trader came to farm,local trader,farm gate,yes,cooperative notice,none,0,5669,267,5402,47.5,72.6,256595.0,0,0,0,0,256595.0,47.5
+S0081,2023,A16,Mustang,2994,0.57,yes,6393,Fuji,A,2023-08-24,2023-09-22,29,no,,local trader,farm gate,no,trader,none,0,1618,70,1548,63.2,104.4,97834.0,0,0,0,0,97834.0,63.2
+S0082,2023,A24,Mustang,2614,0.67,no,8191,Red Delicious,A,2023-09-01,2023-09-22,21,no,,retailer,district market,no,none,cold store,21,1691,84,1607,96.6,102.8,155236.0,3243,5724,0,4261,142008.0,88.4
+S0083,2023,A31,Mustang,2622,0.32,no,4173,Local,A,2023-08-29,2023-09-22,24,no,,direct consumer,district market,no,trader,none,0,1062,59,1003,86.6,70.1,86860.0,2110,3250,0,0,81500.0,81.3
+S0084,2023,A42,Manang,3192,0.57,no,5563,Local,B,2023-09-17,2023-09-22,5,yes,no storage,local trader,farm gate,no,trader,none,0,1169,28,1141,33.6,57.6,38338.0,0,0,0,0,38338.0,33.6
+S0085,2023,A52,Manang,3090,0.3,yes,3840,Local,A,2023-09-22,2023-09-22,0,yes,needed cash,local trader,farm gate,no,trader,none,0,1594,71,1523,41.2,66.6,62748.0,0,0,0,0,62748.0,41.2
+S0086,2023,A60,Mustang,2681,0.37,no,4297,Fuji,B,2023-08-30,2023-09-22,23,no,,wholesaler,Pokhara wholesale,yes,phone call,none,0,1097,94,1003,74.7,87.1,74924.0,12262,3785,4917,0,53960.0,53.8
+S0087,2023,A35,Manang,3494,1.5,yes,17870,Fuji,B,2023-09-14,2023-09-23,9,no,,wholesaler,district market,no,neighbour,none,0,11572,986,10586,65.2,85.3,690207.0,24281,42396,0,0,623530.0,58.9
+S0088,2023,A43,Mustang,2886,0.13,yes,1777,Red Delicious,B,2023-09-06,2023-09-23,17,no,,cooperative,Pokhara wholesale,yes,cooperative notice,none,0,1126,94,1032,77.9,83.5,80393.0,14525,3633,5263,0,56972.0,55.2
+S0089,2023,A58,Manang,3374,0.37,no,4279,Red Delicious,B,2023-09-21,2023-09-23,2,yes,no storage,local trader,farm gate,yes,SMS,none,0,1807,97,1710,46.9,78.2,80199.0,0,0,0,0,80199.0,46.9
+S0090,2023,A38,Jumla,2559,0.6,no,8991,Red Delicious,B,2023-09-05,2023-09-24,19,no,,wholesaler,district market,yes,phone call,traditional,19,3619,580,3039,,74.6,,7460,12647,0,2063,,
+S0091,2023,A10,Manang,3066,0.24,no,3169,Fuji,B,2023-09-23,2023-09-25,2,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1046,39,1007,45.5,87.8,45818.0,0,0,0,0,45818.0,45.5
+S0092,2023,A28,Jumla,2717,0.65,yes,6923,Local,C,2023-09-24,2023-09-25,1,yes,no storage,local trader,farm gate,no,none,none,0,2221,105,2116,25.3,45.9,53535.0,0,0,0,0,53535.0,25.3
+S0093,2023,A36,Mustang,2726,0.54,no,6717,Fuji,C,2023-08-27,2023-09-25,29,no,,retailer,district market,no,none,none,0,2215,177,2038,49.2,55.9,100270.0,4252,6744,0,0,89274.0,43.8
+S0094,2023,A43,Mustang,2886,0.13,yes,1777,fuji,C,2023-09-06,2023-09-25,19,no,,cooperative,Pokhara wholesale,yes,cooperative notice,none,0,651,39,612,56.8,55.7,34762.0,7886,2137,2219,0,22520.0,36.8
+S0095,2023,A47,Mustang,3088,0.35,yes,3865,Fuji,C,2023-08-28,2023-09-25,28,no,,wholesaler,Pokhara wholesale,no,trader,none,0,1693,109,1584,50.0,61.0,79200.0,20328,4305,5079,0,49488.0,31.2
+S0096,2023,A04,Jumla,2456,1.04,no,15446,Fuji,B,2023-09-21,2023-09-26,5,yes,trader came to farm,local trader,farm gate,yes,cooperative notice,none,0,3626,114,3512,54.5,83.6,191404.0,0,0,0,0,191404.0,54.5
+S0097,2023,A10,Manang,3066,0.24,no,3169,Red Delicious,C,2023-09-23,2023-09-26,3,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1142,67,1075,37.4,59.1,40205.0,0,0,0,0,40205.0,37.4
+S0098,2023,A20,Manang,3290,0.37,no,4319,Local,C,2023-09-11,2023-09-26,15,no,,direct consumer,district market,yes,cooperative notice,none,0,1773,111,1662,50.7,42.7,84263.0,3655,6717,0,0,73891.0,44.5
+S0099,2023,A22,Manang,3470,0.36,no,3602,Local,C,2023-09-21,2023-09-26,5,yes,trader came to farm,local trader,farm gate,yes,phone call,none,0,1099,50,1049,25.6,39.5,26854.0,0,0,0,0,26854.0,25.6
+S0100,2023,A52,Manang,3090,0.3,yes,3840,Red Delicious,B,2023-09-22,2023-09-26,4,yes,needed cash,cooperative,Kathmandu wholesale,no,trader,none,0,929,74,855,56.3,68.9,48136.0,20653,3648,3138,0,20697.0,24.2
+S0101,2023,A56,Mustang,2841,0.37,yes,4186,Golden Delicious,C,2023-09-07,2023-09-26,19,no,,local trader,farm gate,yes,cooperative notice,none,0,2311,114,2197,33.7,53.9,74039.0,0,0,0,0,74039.0,33.7
+S0102,2023,A11,Jumla,2543,0.22,no,2655,Red Delicious,A,2023-09-20,2023-09-27,7,yes,no storage,retailer,district market,yes,cooperative notice,none,0,591,37,554,91.9,91.1,50913.0,1188,1873,0,0,47852.0,86.4
+S0103,2023,A50,Jumla,2637,0.23,yes,3305,Local,B,2023-09-18,2023-09-27,9,no,,local trader,farm gate,no,trader,none,0,948,37,911,35.7,57.7,32523.0,0,0,0,0,32523.0,35.7
+S0104,2023,A51,Manang,3248,0.47,yes,5375,Red Delicious,B,2023-09-25,2023-09-28,3,yes,needed cash,wholesaler,Pokhara wholesale,yes,phone call,none,0,1004,76,928,58.7,72.7,54474.0,17319,2877,3536,0,30742.0,33.1
+S0105,2023,A24,Mustang,2614,0.67,no,8191,Fuji,B,2023-09-01,2023-09-29,28,no,,local trader,farm gate,no,none,none,0,2093,70,2023,57.1,85.5,115513.0,0,0,0,0,115513.0,57.1
+S0106,2023,A45,Mustang,2800,0.45,no,5058,Fuji,A,2023-08-31,2023-09-29,29,no,,local trader,farm gate,yes,SMS,none,0,1713,47,1666,69.0,100.6,114954.0,0,0,0,0,114954.0,69.0
+S0107,2023,A45,Mustang,2800,0.45,no,5058,Fuji,B,2023-08-31,2023-09-29,29,no,,wholesaler,Kathmandu wholesale,yes,SMS,none,0,1701,138,1563,92.8,92.3,145046.0,31320,4454,9471,0,99801.0,63.9
+S0108,2023,A54,Mustang,2866,0.4,no,4517,Golden Delicious,A,2023-09-04,2023-09-29,25,no,,retailer,district market,no,none,traditional,25,1274,173,1101,77.6,88.8,85438.0,2629,3411,0,956,78442.0,71.2
+S0109,2023,A24,Mustang,2614,0.67,no,8191,Fuji,C,2023-09-01,2023-09-30,29,no,,wholesaler,Kathmandu wholesale,no,none,none,0,1929,116,1813,48.7,61.4,88293.0,35714,5612,5637,0,41330.0,22.8
+S0110,2023,A44,Mustang,2704,0.78,no,9266,Fuji,A,2023-09-07,2023-09-30,23,no,,wholesaler,district market,no,neighbour,none,0,3881,295,3586,78.8,108.5,282577.0,7488,10236,0,0,264853.0,73.9
+S0111,2023,A08,Mustang,2644,0.7,no,8984,Red Delicious,B,2023-09-04,2023-10-01,27,no,,retailer,district market,no,neighbour,none,0,3780,197,3583,68.7,80.3,246152.0,8038,9471,0,0,228643.0,63.8
+S0112,2023,A25,Jumla,2300,0.55,no,5241,Red Delicious,A,2023-09-05,2023-10-01,26,no,,wholesaler,district market,no,neighbour,none,0,1728,135,1593,85.3,103.8,135883.0,3559,5506,0,0,126818.0,79.6
+S0113,2023,A11,Jumla,2543,0.22,no,2655,Golden Delicious,B,2023-09-20,2023-10-02,12,no,,direct consumer,district market,yes,cooperative notice,none,0,788,60,728,91.5,80.2,66612.0,1593,2487,0,0,62532.0,85.9
+S0114,2023,A22,Manang,3470,0.36,no,3602,Golden Delicious,A,2023-09-21,2023-10-02,11,no,,local trader,farm gate,yes,phone call,traditional,11,1052,99,953,54.6,86.6,52034.0,0,0,0,347,51687.0,54.2
+S0115,2023,A29,Manang,3224,0.28,yes,3932,Red Delicious,C,2023-09-26,2023-10-03,7,yes,needed cash,wholesaler,district market,no,none,none,0,1824,134,1690,44.4,55.9,75036.0,3648,5111,0,0,66277.0,39.2
+S0116,2023,A33,Jumla,2899,0.23,no,3401,Fuji,C,2023-09-15,2023-10-03,18,no,,wholesaler,Pokhara wholesale,yes,phone call,none,0,964,56,908,51.6,60.6,46853.0,19373,2536,2985,0,21959.0,24.2
+S0117,2023,A45,Mustang,2800,0.45,no,5058,Golden Delicious,B,2023-08-31,2023-10-03,33,no,,wholesaler,Kathmandu wholesale,yes,SMS,cold store,33,1644,98,1546,59.1,72.0,91369.0,31800,5005,5830,6510,42224.0,27.3
+S0118,2023,A59,Mustang,2825,0.9,no,12034,Fuji,B,2023-08-21,2023-10-03,43,no,,direct consumer,district market,no,none,traditional,43,3775,468,3307,81.7,76.4,270182.0,7424,9663,0,4870,248225.0,75.1
+S0119,2023,A02,Jumla,2621,0.56,no,8357,Fuji,A,2023-09-11,2023-10-04,23,no,,retailer,district market,yes,cooperative notice,none,0,4228,214,4014,89.6,100.0,359654.0,8062,11072,0,0,340520.0,84.8
+S0120,2023,A13,Manang,3342,0.22,yes,2607,Golden Delicious,B,2023-09-13,2023-10-04,21,no,,direct consumer,district market,no,trader,cold store,21,584,30,554,84.3,70.8,46702.0,1271,1811,0,1472,42148.0,76.1
+S0121,2023,A19,Mustang,2666,0.55,no,7552,Fuji,A,2023-09-05,2023-10-04,29,no,,wholesaler,Pokhara wholesale,yes,SMS,none,0,2082,117,1965,92.6,106.4,181959.0,25283,7426,11568,0,137682.0,70.1
+S0122,2023,A48,Jumla,2451,0.48,no,4436,Red Delicious,C,2023-09-10,2023-10-04,24,no,,local trader,farm gate,yes,cooperative notice,none,0,1142,28,1114,45.0,63.8,50130.0,0,0,0,0,50130.0,45.0
+S0123,2023,A27,Jumla,2400,0.47,yes,6560,Fuji,A,2023-09-09,2023-10-05,26,no,,wholesaler,Kathmandu wholesale,no,trader,none,0,2092,172,1920,82.2,102.1,157824.0,52596,7402,10318,0,87508.0,45.6
+S0124,2023,A42,Manang,3192,0.57,no,5563,Red Delicious,C,2023-09-17,2023-10-05,18,no,,direct consumer,district market,no,trader,none,0,1542,86,1456,64.6,60.8,94058.0,3148,5791,0,0,85119.0,58.5
+S0125,2023,A02,Jumla,2621,0.56,no,8357,Local,B,2023-09-11,2023-10-06,25,no,,retailer,district market,yes,cooperative notice,none,0,4129,345,3784,65.0,62.3,245960.0,7873,10999,0,0,227088.0,60.0
+S0126,2023,A39,Jumla,2735,0.74,no,7895,Local,B,2023-09-11,2023-10-06,25,no,,wholesaler,Kathmandu wholesale,yes,SMS,none,0,2393,135,2258,54.7,59.8,123513.0,66271,9462,7854,0,39926.0,17.7
+S0127,2023,A26,Jumla,2511,0.44,yes,4117,Red Delicious,B,2023-09-17,2023-10-07,20,no,,wholesaler,Kathmandu wholesale,yes,SMS,traditional,20,764,106,658,77.2,83.9,50798.0,20668,2229,3539,458,23904.0,36.3
+S0128,2023,A26,Jumla,2511,0.44,yes,4117,Golden Delicious,B,2023-09-17,2023-10-07,20,no,,wholesaler,Kathmandu wholesale,yes,SMS,none,0,1086,63,1023,71.2,74.2,72838.0,27255,4109,4639,0,36835.0,36.0
+S0129,2023,A29,Manang,3224,0.28,yes,3932,Golden Delicious,C,2023-09-26,2023-10-07,11,no,,cooperative,Kathmandu wholesale,no,none,none,0,2108,131,1977,45.3,51.5,89558.0,44773,8155,5730,0,30900.0,15.6
+S0130,2023,A33,Jumla,2899,0.23,no,3401,Golden Delicious,C,2023-09-15,2023-10-07,22,no,,wholesaler,Kathmandu wholesale,yes,phone call,none,0,1111,79,1032,48.1,54.6,49639.0,29148,3483,3206,0,13802.0,13.4
+S0131,2023,A38,Jumla,2559,0.6,no,8991,Red Delicious,B,2023-09-05,2023-10-07,32,no,,direct consumer,district market,yes,phone call,traditional,32,5372,874,4498,103.2,82.5,464194.0,10418,15615,0,5157,433004.0,96.3
+S0132,2023,A03,Jumla,2364,0.2,yes,2198,Golden Delicious,B,2023-09-17,2023-10-09,22,no,,cooperative,Pokhara wholesale,yes,cooperative notice,none,0,405,32,373,65.6,76.3,24469.0,7855,1268,1594,0,13752.0,36.9
+S0133,2023,A39,Jumla,2735,0.74,no,7895,Local,B,2023-09-11,2023-10-09,28,no,,local trader,farm gate,yes,SMS,traditional,28,3385,432,2953,41.4,62.7,122254.0,0,0,0,2843,119411.0,40.4
+S0134,2023,A58,Manang,3374,0.37,no,4279,Fuji,C,2023-09-21,2023-10-09,18,no,,retailer,district market,yes,SMS,none,0,1588,86,1502,62.5,63.1,93875.0,3255,3974,0,0,86646.0,57.7
+S0135,2023,A13,Manang,3342,0.22,yes,2607,Red Delicious,B,2023-09-13,2023-10-10,27,no,,direct consumer,district market,no,trader,none,0,579,42,537,,85.1,,1191,1530,0,0,,
+S0136,2023,A52,Manang,3090,0.3,yes,3840,Fuji,C,2023-09-22,2023-10-11,19,no,,cooperative,Pokhara wholesale,no,trader,none,0,1317,110,1207,49.8,66.9,60109.0,20502,5181,3935,0,30491.0,25.3
+S0137,2023,A51,Manang,3248,0.47,yes,5375,Fuji,A,2023-09-25,2023-10-12,17,no,,wholesaler,Pokhara wholesale,yes,phone call,none,0,1621,104,1517,91.3,106.7,138502.0,28286,4282,8880,0,97054.0,64.0
+S0138,2023,A58,Manang,3374,0.37,no,4279,Red Delicious,C,2023-09-21,2023-10-12,21,no,,retailer,district market,yes,SMS,none,0,884,47,837,51.3,57.2,42938.0,1647,3197,0,0,38094.0,45.5
+S0139,2023,A42,Manang,3192,0.57,no,5563,Red Delicious,B,2023-09-17,2023-10-14,27,no,,direct consumer,district market,no,trader,none,0,1425,121,1304,99.2,83.6,129357.0,2834,4132,0,0,122391.0,93.9
+S0140,2023,A26,Jumla,2511,0.44,yes,4117,Local,C,2023-09-17,2023-10-15,28,no,,cooperative,Kathmandu wholesale,yes,SMS,none,0,1313,102,1211,43.2,42.6,52315.0,31254,4491,3403,0,13167.0,10.9
+S0141,2023,A51,Manang,3248,0.47,yes,5375,Fuji,C,2023-09-25,2023-10-15,20,no,,cooperative,Pokhara wholesale,yes,phone call,none,0,1425,87,1338,57.0,64.7,76266.0,25045,4079,4874,0,42268.0,31.6
+S0142,2023,A11,Jumla,2543,0.22,no,2655,Red Delicious,B,2023-09-20,2023-10-16,26,no,,local trader,farm gate,yes,cooperative notice,none,0,577,18,559,52.6,78.1,29403.0,0,0,0,0,29403.0,52.6
+S0143,2023,A14,Jumla,2826,0.37,no,4955,Local,A,2023-09-18,2023-10-16,28,no,,local trader,farm gate,no,neighbour,none,0,1668,96,1572,46.1,71.6,72469.0,0,0,0,0,72469.0,46.1
+S0144,2023,A10,Manang,3066,0.24,no,3169,Local,B,2023-09-23,2023-10-18,25,no,,wholesaler,Kathmandu wholesale,no,neighbour,none,0,981,52,929,47.8,56.1,44406.0,20160,2645,2814,0,18787.0,20.2
+S0145,2023,A15,Jumla,2466,0.75,yes,11160,Golden Delicious,B,2023-09-21,2023-10-19,28,no,,cooperative,Pokhara wholesale,no,none,none,0,7216,634,6582,60.5,69.5,398211.0,147448,28609,26194,0,195960.0,29.8
+S0146,2023,A18,Mustang,2878,0.2,no,1800,Fuji,A,2023-08-22,2023-10-19,58,no,,wholesaler,district market,no,none,traditional,58,605,63,542,74.4,97.2,40325.0,1241,1906,0,1053,36125.0,66.7
+S0147,2023,A04,Jumla,2456,1.04,no,15446,Red Delicious,C,2023-09-21,2023-10-20,29,no,,wholesaler,district market,yes,cooperative notice,none,0,6151,473,5678,47.5,56.4,269705.0,13170,20848,0,0,235687.0,41.5
+S0148,2023,A13,Manang,3342,0.22,yes,2607,Red Delicious,A,2023-09-13,2023-10-20,37,no,,cooperative,Kathmandu wholesale,no,trader,cold store,37,743,48,695,74.8,90.0,51986.0,16906,2790,3335,3299,25656.0,36.9
+S0149,2023,A40,Jumla,2636,1.05,no,10845,Golden Delicious,B,2023-09-23,2023-10-20,27,no,,local trader,farm gate,no,trader,cold store,27,3001,72,2929,50.6,75.4,148207.0,0,0,0,9723,138484.0,47.3
+S0150,2023,A51,Manang,3248,0.47,yes,5375,Red Delicious,C,2023-09-25,2023-10-20,25,no,,cooperative,Kathmandu wholesale,yes,phone call,none,0,1325,68,1257,58.0,53.9,72906.0,28734,3902,4611,0,35659.0,28.4
+S0151,2023,A28,Jumla,2717,0.65,yes,6923,Golden Delicious,B,2023-09-24,2023-10-21,27,no,,local trader,farm gate,no,none,none,0,2345,73,2272,44.3,73.7,100650.0,0,0,0,0,100650.0,44.3
+S0152,2023,A40,Jumla,2636,1.05,no,10845,Golden Delicious,B,2023-09-23,2023-10-21,28,no,,wholesaler,Kathmandu wholesale,no,trader,cold store,28,2742,173,2569,59.2,70.7,152085.0,66463,7189,9740,9213,59480.0,23.2
+S0153,2023,A42,Manang,3192,0.57,no,5563,Red Delicious,B,2023-09-17,2023-10-22,35,no,,local trader,farm gate,no,trader,traditional,35,1427,178,1249,52.8,82.0,65947.0,0,0,0,1498,64449.0,51.6
+S0154,2023,A60,Mustang,2681,0.37,no,4297,Local,A,2023-08-30,2023-10-24,55,no,,local trader,farm gate,yes,phone call,traditional,55,1586,131,1455,45.9,68.9,66784.0,0,0,0,2617,64167.0,44.1
+S0155,2023,A49,Mustang,2739,0.3,no,3020,Red Delicious,A,2023-08-25,2023-08-22,-3,no,,wholesaler,Pokhara wholesale,no,trader,cold store,62,1227,85,1142,74.7,91.8,85307.0,15485,3399,5499,9129,51795.0,45.4
+S0156,2023,A57,Manang,3003,0.97,no,12657,Red Delicious,A,2023-09-29,2023-10-28,29,no,,wholesaler,district market,no,neighbour,none,0,5907,432,5475,68.0,89.9,372300.0,11656,19633,0,0,341011.0,62.3
+S0157,2023,A54,Mustang,2866,0.4,no,4517,Golden Delicious,B,2023-09-04,2023-11-02,59,no,,wholesaler,district market,no,none,traditional,59,1663,134,1529,61.6,77.9,94186.0,3291,5586,0,2944,82365.0,53.9
+S0158,2023,A12,Jumla,2782,0.39,no,5120,Local,B,2023-09-13,2023-11-04,52,no,,local trader,farm gate,yes,cooperative notice,cold store,52,1850,42,1808,40.4,60.4,73043.0,0,0,0,11544,61499.0,34.0
+S0159,2023,A28,Jumla,2717,0.65,yes,6923,Local,B,2023-09-24,2023-11-04,41,no,,cooperative,Pokhara wholesale,no,none,traditional,41,2357,251,2106,59.8,65.5,125939.0,51619,7387,8457,2899,55577.0,26.4
+S0160,2023,A26,Jumla,2511,0.44,yes,4117,Red Delicious,A,2023-09-17,2023-11-08,52,no,,wholesaler,Kathmandu wholesale,yes,SMS,traditional,52,954,136,818,98.4,111.8,80491.0,24919,2695,5632,1488,45757.0,55.9
+S0161,2023,A22,Manang,3470,0.36,no,3602,Golden Delicious,B,2023-09-21,2023-11-12,52,no,,direct consumer,district market,yes,phone call,traditional,52,1451,243,1208,100.8,81.1,121766.0,2838,5609,0,2264,111055.0,91.9
+S0162,2023,A48,Jumla,2451,0.48,no,4436,Red Delicious,B,2023-09-10,2023-11-15,66,no,,wholesaler,Kathmandu wholesale,yes,cooperative notice,cold store,66,1573,82,1491,77.8,89.1,116000.0,40334,6224,7343,12458,49641.0,33.3
+S0163,2023,A57,Manang,3003,0.97,no,12657,Fuji,B,2023-09-29,2023-11-16,48,no,,local trader,farm gate,no,neighbour,traditional,48,6750,374,6376,59.2,98.0,377459.0,0,0,0,9720,367739.0,57.7
+S0164,2023,A12,Jumla,2782,0.39,no,5120,Local,A,2023-09-13,2023-11-26,74,no,,local trader,farm gate,yes,cooperative notice,cold store,74,1831,48,1783,48.2,73.0,85941.0,0,0,0,16259,69682.0,39.1
+S0165,2023,A17,Jumla,2577,0.26,no,3074,Red Delicious,A,2023-09-13,2023-11-28,76,no,,wholesaler,Kathmandu wholesale,no,neighbour,cold store,76,884,45,839,81.3,98.1,68211.0,23872,3220,4312,8062,28745.0,34.3
+S0166,2023,A17,Jumla,2577,0.26,no,3074,Golden Delicious,A,2023-09-13,2023-11-30,78,no,,wholesaler,Kathmandu wholesale,no,neighbour,cold store,78,841,51,790,72.0,88.1,56880.0,19866,2200,3633,7872,23309.0,29.5
+S0167,2023,A32,Jumla,2743,1.21,no,13790,Red Delicious,A,2023-09-07,2023-12-04,88,no,,wholesaler,Kathmandu wholesale,no,neighbour,cold store,88,3985,256,3729,90.5,108.7,337474.0,101522,13102,21639,42082,159129.0,42.7
+S0168,2023,A32,Jumla,2743,1.21,no,13790,Red Delicious,A,2023-09-07,2023-12-06,90,no,,local trader,farm gate,no,neighbour,cold store,90,4223,160,4063,73.3,116.2,297818.0,0,0,0,45608,252210.0,62.1
+S0169,2023,A40,Jumla,2636,1.05,no,10845,Fuji,B,2023-09-23,2023-12-11,79,no,,direct consumer,district market,no,trader,cold store,79,1681,98,1583,119.6,102.9,189327.0,3504,5062,0,15936,164825.0,104.1
+S0170,2023,A03,Jumla,2364,0.2,yes,2198,Golden Delicious,B,2023-09-17,2023-12-16,90,no,,cooperative,Pokhara wholesale,yes,cooperative notice,cold store,90,560,30,530,81.7,93.0,43301.0,10240,2019,2745,6048,22249.0,42.0
+S0171,2023,A17,Jumla,2577,0.26,no,3074,Red Delicious,B,2023-09-13,2023-12-21,99,no,,direct consumer,district market,no,neighbour,cold store,99,1349,99,1250,107.5,93.7,134375.0,2619,5273,0,16026,110457.0,88.4
+S0172,2023,A50,Jumla,2637,0.23,yes,3305,Red Delicious,A,2023-09-18,2023-12-23,96,no,,cooperative,Kathmandu wholesale,no,trader,cold store,96,962,69,893,106.9,124.5,95462.0,26834,3617,6170,11082,47759.0,53.5
+S0173,2023,A40,Jumla,2636,1.05,no,10845,Local,B,2023-09-23,2023-12-27,95,no,,wholesaler,district market,no,trader,cold store,95,3421,197,3224,54.0,74.1,174096.0,7490,13576,0,38999,114031.0,35.4
+S0174,2023,A50,Jumla,2637,0.23,yes,3305,Golden Delicious,B,2023-09-18,2024-01-02,106,no,,wholesaler,Pokhara wholesale,no,trader,cold store,106,626,32,594,76.0,99.3,45144.0,12986,1800,2855,7963,19540.0,32.9
+S0175,2023,A50,Jumla,2637,0.23,yes,3305,Fuji,B,2023-09-18,2024-01-03,107,no,,cooperative,Kathmandu wholesale,no,trader,cold store,107,769,43,726,918.0,105.8,66647.0,18297,2729,4236,9874,31511.0,43.4
+S0176,2024,A30,Mustang,2653,0.82,no,11781,Fuji,B,2024-08-20,2024-08-20,0,yes,trader came to farm,local trader,farm gate,yes,SMS,none,0,6270,312,5958,47.8,79.2,284792.0,0,0,0,0,284792.0,47.8
+S0177,2024,A49,Mustang,2739,0.3,no,3938,Fuji,B,2024-08-21,2024-08-22,1,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1164,33,1131,42.0,78.7,47502.0,0,0,0,0,47502.0,42.0
+S0178,2024,A59,Mustang,2825,0.9,no,11632,Fuji,A,2024-08-22,2024-08-22,0,yes,no storage,local trader,farm gate,yes,cooperative notice,none,0,5381,280,5101,58.7,101.1,299429.0,0,0,0,0,299429.0,58.7
+S0179,2024,A21,Mustang,2751,0.36,no,5744,Local,A,2024-08-22,2024-08-23,1,yes,no storage,local trader,farm gate,no,none,none,0,1520,62,1458,34.4,64.0,50155.0,0,0,0,0,50155.0,34.4
+S0180,2024,A49,Mustang,2739,0.3,no,3938,Fuji,B,2024-08-21,2024-08-23,2,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1236,32,1204,49.7,85.1,59839.0,0,0,0,0,59839.0,49.7
+S0181,2024,A54,Mustang,2866,0.4,no,6513,Local,A,2024-08-22,2024-08-23,1,yes,no storage,local trader,farm gate,no,trader,none,0,1496,31,1465,34.7,65.3,50836.0,0,0,0,0,50836.0,34.7
+S0182,2024,A01,Mustang,2935,0.4,no,5436,Red Delicious,C,2024-08-23,2024-08-25,2,yes,trader came to farm,local trader,farm gate,no,none,none,0,2692,120,2572,30.8,56.2,79218.0,0,0,0,0,79218.0,30.8
+S0183,2024,A06,Mustang,2684,0.27,no,3745,Red Delicious,C,2024-08-25,2024-08-25,0,yes,no storage,local trader,farm gate,no,none,none,0,836,24,812,27.7,48.6,22492.0,0,0,0,0,22492.0,27.7
+S0184,2024,A56,Mustang,2841,0.37,yes,5920,Golden Delicious,C,2024-08-24,2024-08-25,1,yes,debt repayment,cooperative,Pokhara wholesale,no,none,none,0,1650,100,1550,38.4,44.3,59520.0,21066,4340,3802,0,30312.0,19.6
+S0185,2024,A01,Mustang,2935,0.4,no,5436,Fuji,C,2024-08-23,2024-08-26,3,yes,needed cash,local trader,farm gate,no,none,none,0,2744,97,2647,35.2,59.6,93174.0,0,0,0,0,93174.0,35.2
+S0186,2024,A16,Mustang,2994,0.57,yes,7060,Local,A,2024-08-22,2024-08-26,4,yes,needed cash,local trader,farm gate,no,trader,none,0,2589,102,2487,32.2,59.1,80081.0,0,0,0,0,80081.0,32.2
+S0187,2024,A16,Mustang,2994,0.57,yes,7060,Red Delicious,C,2024-08-22,2024-08-26,4,yes,needed cash,wholesaler,Kathmandu wholesale,no,trader,none,0,2068,166,1902,48.4,54.2,92057.0,37279,6107,6005,0,42666.0,22.4
+S0188,2024,A21,Mustang,2751,0.36,no,5744,Fuji,C,2024-08-22,2024-08-26,4,yes,no storage,local trader,farm gate,no,none,none,0,1456,34,1422,37.2,60.4,52898.0,0,0,0,0,52898.0,37.2
+S0189,2024,A59,Mustang,2825,0.9,no,11632,Golden Delicious,B,2024-08-22,2024-08-26,4,yes,needed cash,local trader,farm gate,yes,cooperative notice,none,0,6251,186,6065,42.1,72.4,255336.0,0,0,0,0,255336.0,42.1
+S0190,2024,A06,Mustang,2684,0.27,no,3745,Local,C,2024-08-25,2024-08-28,3,yes,needed cash,local trader,farm gate,no,none,none,0,746,29,717,25.6,42.4,18355.0,0,0,0,0,18355.0,25.6
+S0191,2024,A30,Mustang,2653,0.82,no,11781,Fuji,B,2024-08-20,2024-08-28,8,no,,retailer,district market,yes,SMS,none,0,5511,433,5078,82.5,82.7,418935.0,10367,14901,0,0,393667.0,77.5
+S0192,2024,A47,Mustang,3088,0.35,yes,5541,Red Delicious,B,2024-08-23,2024-08-28,5,yes,needed cash,direct consumer,district market,yes,cooperative notice,none,0,1434,88,1346,100.5,77.0,135273.0,2610,4185,0,0,128478.0,95.5
+S0193,2024,A47,Mustang,3088,0.35,yes,5541,Red Delicious,C,2024-08-23,2024-08-28,5,yes,trader came to farm,cooperative,Pokhara wholesale,yes,cooperative notice,none,0,1577,126,1451,49.6,54.6,71970.0,19170,4811,4693,0,43296.0,29.8
+S0194,2024,A56,Mustang,2841,0.37,yes,5920,Fuji,A,2024-08-24,2024-08-29,5,yes,no storage,cooperative,Kathmandu wholesale,no,none,none,0,1749,99,1650,93.7,96.8,154605.0,31051,5314,9833,0,108407.0,65.7
+S0195,2024,A47,Mustang,3088,0.35,yes,5541,Red Delicious,B,2024-08-23,2024-08-31,8,no,,cooperative,Kathmandu wholesale,yes,cooperative notice,none,0,1463,111,1352,68.6,74.0,92747.0,27516,4616,6022,0,54593.0,40.4
+S0196,2024,A05,Mustang,2716,1.05,no,17939,Fuji,C,2024-09-02,2024-09-02,0,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,4391,183,4208,29.1,50.3,122453.0,0,0,0,0,122453.0,29.1
+S0197,2024,A05,Mustang,2716,1.05,no,17939,Fuji,B,2024-09-02,2024-09-02,0,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,4354,148,4206,43.4,73.9,182540.0,0,0,0,0,182540.0,43.4
+S0198,2024,A08,Mustang,2644,0.7,no,10422,Fuji,C,2024-08-28,2024-09-02,5,yes,needed cash,local trader,farm gate,no,neighbour,none,0,4791,259,4532,28.9,52.7,130975.0,0,0,0,0,130975.0,28.9
+S0199,2024,A37,Mustang,2850,0.93,no,11072,Golden Delicious,A,2024-09-02,2024-09-02,0,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,3107,156,2951,46.7,76.9,137812.0,0,0,0,0,137812.0,46.7
+S0200,2024,A45,Mustang,2800,0.45,no,7186,Red Delicious,C,2024-08-31,2024-09-02,2,yes,trader came to farm,local trader,farm gate,no,trader,none,0,1326,50,1276,27.3,45.0,34835.0,0,0,0,0,34835.0,27.3
+S0201,2024,A53,Mustang,2640,0.24,no,2578,Red Delicious,B,2024-08-31,2024-09-02,2,yes,trader came to farm,local trader,farm gate,no,none,none,0,1032,50,982,35.1,64.8,34468.0,0,0,0,0,34468.0,35.1
+S0202,2024,A37,Mustang,2850,0.93,no,11072,Red Delicious,B,2024-09-02,2024-09-04,2,yes,no storage,local trader,farm gate,no,neighbour,none,0,3912,183,3729,42.4,72.5,158110.0,0,0,0,0,158110.0,42.4
+S0203,2024,A37,Mustang,2850,0.93,no,11072,Red Delicious,B,2024-09-02,2024-09-05,3,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,4053,161,3892,39.6,70.7,154123.0,0,0,0,0,154123.0,39.6
+S0204,2024,A43,Mustang,2886,0.13,yes,1377,Fuji,B,2024-09-02,2024-09-06,4,yes,no storage,cooperative,Pokhara wholesale,yes,phone call,none,0,877,66,811,64.9,68.7,52634.0,10435,3187,3415,0,35597.0,43.9
+S0205,2024,A53,Mustang,2640,0.24,no,2578,Local,A,2024-08-31,2024-09-06,6,yes,no storage,local trader,farm gate,no,none,none,0,837,30,807,37.4,62.3,30182.0,0,0,0,0,30182.0,37.4
+S0206,2024,A60,Mustang,2681,0.37,no,6350,Red Delicious,A,2024-09-01,2024-09-06,5,yes,fear of price fall,local trader,farm gate,yes,phone call,none,0,3657,163,3494,54.1,78.5,189025.0,0,0,0,0,189025.0,54.1
+S0207,2024,A07,Mustang,2694,0.48,no,6008,Red Delicious,A,2024-09-06,2024-09-08,2,yes,needed cash,local trader,farm gate,no,neighbour,none,0,2149,44,2105,51.0,85.1,107355.0,0,0,0,0,107355.0,51.0
+S0208,2024,A09,Mustang,2714,0.45,no,7209,Golden Delicious,B,2024-09-05,2024-09-08,3,yes,needed cash,local trader,farm gate,yes,phone call,none,0,2039,64,1975,41.8,65.8,82555.0,0,0,0,0,82555.0,41.8
+S0209,2024,A31,Mustang,2622,0.32,no,4525,Fuji,B,2024-09-08,2024-09-08,0,yes,fear of price fall,local trader,farm gate,no,none,none,0,1249,57,1192,39.7,69.7,47322.0,0,0,0,0,47322.0,39.7
+S0210,2024,A09,Mustang,2714,0.45,no,7209,Red Delicious,A,2024-09-05,2024-09-09,4,yes,needed cash,local trader,farm gate,yes,phone call,none,0,1292,34,1258,54.6,87.7,68687.0,0,0,0,0,68687.0,54.6
+S0211,2024,A21,Mustang,2751,0.36,no,5744,Local,A,2024-08-22,2024-09-09,18,no,,wholesaler,Kathmandu wholesale,no,none,none,0,2768,179,2589,45.8,58.2,118576.0,49620,8239,7606,0,53111.0,20.5
+S0212,2024,A19,Mustang,2666,0.55,no,6632,Red Delicious,C,2024-08-21,2024-09-10,20,no,,retailer,district market,no,none,none,0,2994,156,2838,50.3,54.0,142751.0,6481,10557,0,0,125713.0,44.3
+S0213,2024,A25,Jumla,2300,0.55,no,8098,Red Delicious,A,2024-09-07,2024-09-10,3,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,2469,134,2335,48.8,87.5,113948.0,0,0,0,0,113948.0,48.8
+S0214,2024,A02,Jumla,2621,0.56,no,7276,Red Delicious,B,2024-09-08,2024-09-11,3,yes,trader came to farm,local trader,farm gate,yes,SMS,none,0,2895,87,2808,45.7,74.4,128326.0,0,0,0,0,128326.0,45.7
+S0215,2024,A14,Jumla,2826,0.37,no,5804,Fuji,C,2024-09-09,2024-09-11,2,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1368,31,1337,29.9,53.9,39976.0,0,0,0,0,39976.0,29.9
+S0216,2024,A31,Mustang,2622,0.32,no,4525,Local,B,2024-09-08,2024-09-11,3,yes,needed cash,local trader,farm gate,no,none,none,0,1403,57,1346,28.7,49.3,38630.0,0,0,0,0,38630.0,28.7
+S0217,2024,A34,Jumla,2862,0.62,no,9131,Golden Delicious,B,2024-09-11,2024-09-11,0,yes,no storage,local trader,farm gate,no,none,none,0,3665,123,3542,35.3,61.9,125033.0,0,0,0,0,125033.0,35.3
+S0218,2024,A36,Mustang,2726,0.54,no,7691,Local,B,2024-09-08,2024-09-11,3,yes,needed cash,local trader,farm gate,yes,phone call,none,0,4398,118,4280,33.4,50.9,142952.0,0,0,0,0,142952.0,33.4
+S0219,2024,A38,Jumla,2559,0.6,no,9721,Golden Delicious,A,2024-09-11,2024-09-11,0,yes,needed cash,local trader,farm gate,no,neighbour,none,0,2970,125,2845,46.3,77.9,131724.0,0,0,0,0,131724.0,46.3
+S0220,2024,A45,Mustang,2800,0.45,no,7186,Golden Delicious,A,2024-08-31,2024-09-11,11,no,,retailer,district market,no,trader,none,0,1901,124,1777,65.9,72.0,117104.0,3872,4858,0,0,108374.0,61.0
+S0221,2024,A58,Manang,3374,0.37,no,4532,Local,A,2024-09-10,2024-09-11,1,yes,needed cash,local trader,farm gate,yes,SMS,none,0,849,36,813,,61.4,,0,0,0,0,,
+S0222,2024,A02,Jumla,2621,0.56,no,7276,Fuji,A,2024-09-08,2024-09-12,4,yes,needed cash,retailer,district market,yes,SMS,none,0,4381,252,4129,88.4,90.2,365004.0,9020,11713,0,0,344271.0,83.4
+S0223,2024,A23,Mustang,2723,0.4,yes,5016,Golden Delicious,A,2024-09-05,2024-09-12,7,yes,needed cash,cooperative,Kathmandu wholesale,no,neighbour,none,0,1392,72,1320,64.0,69.4,84480.0,23264,5542,5345,0,50329.0,38.1
+S0224,2024,A32,Jumla,2743,1.21,no,13474,Red Delicious,C,2024-09-10,2024-09-12,2,yes,no storage,local trader,farm gate,no,trader,none,0,2610,52,2558,33.7,53.6,86205.0,0,0,0,0,86205.0,33.7
+S0225,2024,A55,Mustang,2634,0.53,no,6009,Fuji,B,2024-09-08,2024-09-12,4,yes,debt repayment,local trader,farm gate,yes,cooperative notice,none,0,2960,146,2814,48.0,72.9,135072.0,0,0,0,0,135072.0,48.0
+S0226,2024,A32,Jumla,2743,1.21,no,13474,Red Delicious,C,2024-09-10,2024-09-13,3,yes,needed cash,local trader,farm gate,no,trader,none,0,3008,110,2898,27.3,48.7,79115.0,0,0,0,0,79115.0,27.3
+S0227,2024,A34,Jumla,2862,0.62,no,9131,Local,B,2024-09-11,2024-09-13,2,yes,no storage,local trader,farm gate,no,none,none,0,2624,97,2527,27.8,50.7,70251.0,0,0,0,0,70251.0,27.8
+S0228,2024,A36,Mustang,2726,0.54,no,7691,Red Delicious,A,2024-09-08,2024-09-13,5,yes,needed cash,local trader,farm gate,yes,phone call,none,0,3293,99,3194,59.2,86.6,189085.0,0,0,0,0,189085.0,59.2
+S0229,2024,A32,Jumla,2743,1.21,no,13474,Red Delicious,B,2024-09-10,2024-09-14,4,yes,debt repayment,local trader,farm gate,no,trader,none,0,4463,118,4345,,66.2,,0,0,0,0,,
+S0230,2024,A38,Jumla,2559,0.6,no,9721,Local,C,2024-09-11,2024-09-14,3,yes,debt repayment,local trader,farm gate,no,neighbour,none,0,2162,79,2083,21.3,36.8,44368.0,0,0,0,0,44368.0,21.3
+S0231,2024,A56,Mustang,2841,0.37,yes,5920,Fuji,B,2024-08-24,2024-09-14,21,no,,cooperative,Kathmandu wholesale,no,none,none,0,2521,226,2295,72.2,72.4,165699.0,49239,7245,10921,0,98294.0,42.8
+S0232,2024,A58,Manang,3374,0.37,no,4532,Golden Delicious,A,2024-09-10,2024-09-14,4,yes,needed cash,local trader,farm gate,yes,SMS,none,0,1004,48,956,57.4,81.0,54874.0,0,0,0,0,54874.0,57.4
+S0233,2024,A06,Mustang,2684,0.27,no,3745,Local,B,2024-08-25,2024-09-15,21,no,,wholesaler,Kathmandu wholesale,no,none,none,0,1060,82,978,38.5,49.4,37653.0,20258,2683,2449,0,12263.0,12.5
+S0234,2024,A08,Mustang,2644,0.7,no,10422,Red Delicious,C,2024-08-28,2024-09-15,18,no,,wholesaler,district market,no,neighbour,none,0,5631,423,5208,38.1,52.7,198425.0,10905,19855,0,0,167665.0,32.2
+S0235,2024,A34,Jumla,2862,0.62,no,9131,Golden Delicious,B,2024-09-11,2024-09-15,4,yes,trader came to farm,local trader,farm gate,no,none,none,0,2842,113,2729,37.1,70.0,101246.0,0,0,0,0,101246.0,37.1
+S0236,2024,A54,Mustang,2866,0.4,no,6513,Fuji,B,2024-08-22,2024-09-15,24,no,,direct consumer,district market,no,trader,none,0,1554,125,1429,78.0,76.5,111462.0,3334,4755,0,0,103373.0,72.3
+S0237,2024,A18,Mustang,2878,0.2,no,2432,Red Delicious,A,2024-08-29,2024-09-16,18,no,,local trader,farm gate,yes,SMS,none,0,938,33,905,59.9,94.4,54210.0,0,0,0,0,54210.0,59.9
+S0238,2024,A19,Mustang,2666,0.55,no,6632,Red Delicious,B,2024-08-21,2024-09-16,26,no,,local trader,farm gate,no,none,none,0,3638,118,3520,46.1,73.4,162272.0,0,0,0,0,162272.0,46.1
+S0239,2024,A42,Manang,3192,0.57,no,9664,Fuji,B,2024-09-13,2024-09-16,3,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,2746,78,2668,43.8,73.6,116858.0,0,0,0,0,116858.0,43.8
+S0240,2024,A04,Jumla,2456,1.04,no,14097,Red Delicious,B,2024-09-13,2024-09-17,4,yes,needed cash,wholesaler,Kathmandu wholesale,yes,cooperative notice,none,0,3056,248,2808,65.8,72.8,184766.0,80030,10188,12065,0,82483.0,29.4
+S0241,2024,A04,Jumla,2456,1.04,no,14097,Golden Delicious,C,2024-09-13,2024-09-17,4,yes,trader came to farm,local trader,farm gate,yes,cooperative notice,none,0,3321,167,3154,28.0,44.4,88312.0,0,0,0,0,88312.0,28.0
+S0242,2024,A16,Mustang,2994,0.57,yes,7060,Local,A,2024-08-22,2024-09-17,26,no,,wholesaler,district market,no,trader,none,0,2403,165,2238,47.3,61.2,105857.0,4362,9364,0,0,92131.0,41.2
+S0243,2024,A33,Jumla,2899,0.23,no,2534,Golden Delicious,B,2024-09-16,2024-09-17,1,yes,needed cash,local trader,farm gate,yes,phone call,none,0,1409,32,1377,35.3,60.4,48608.0,0,0,0,0,48608.0,35.3
+S0244,2024,A41,Jumla,2382,0.26,no,2915,Fuji,B,2024-09-14,2024-09-17,3,yes,trader came to farm,wholesaler,Pokhara wholesale,no,none,none,0,894,64,830,58.5,76.7,48555.0,19312,3060,3138,0,23045.0,27.8
+S0245,2024,A41,Jumla,2382,0.26,no,2915,Golden Delicious,C,2024-09-14,2024-09-17,3,yes,needed cash,local trader,farm gate,no,none,none,0,661,26,635,27.3,45.1,17336.0,0,0,0,0,17336.0,27.3
+S0246,2024,A51,Manang,3248,0.47,yes,7032,Golden Delicious,B,2024-09-17,2024-09-17,0,yes,needed cash,cooperative,Kathmandu wholesale,yes,phone call,none,0,1419,76,1343,62.2,65.0,83535.0,33977,4764,5296,0,39498.0,29.4
+S0247,2024,A58,Manang,3374,0.37,no,4532,Fuji,C,2024-09-10,2024-09-17,7,yes,needed cash,local trader,farm gate,yes,SMS,none,0,1336,75,1261,41.1,59.0,51827.0,0,0,0,0,51827.0,41.1
+S0248,2024,A05,Mustang,2716,1.05,no,17939,Golden Delicious,C,2024-09-02,2024-09-18,16,no,,direct consumer,district market,no,neighbour,none,0,3909,267,3642,51.3,46.2,186835.0,7872,14406,0,0,164557.0,45.2
+S0249,2024,A41,Jumla,2382,0.26,no,2915,Fuji,B,2024-09-14,2024-09-18,4,yes,trader came to farm,local trader,farm gate,no,none,none,0,593,30,563,43.7,75.0,24603.0,0,0,0,0,24603.0,43.7
+S0250,2024,A49,Mustang,2739,0.3,no,3938,Golden Delicious,C,2024-08-21,2024-09-18,28,no,,wholesaler,Pokhara wholesale,no,neighbour,none,0,789,59,730,35.8,43.9,26134.0,10226,2847,1695,0,11366.0,15.6
+S0251,2024,A04,Jumla,2456,1.04,no,14097,Fuji,A,2024-09-13,2024-09-19,6,yes,no storage,wholesaler,district market,yes,cooperative notice,none,0,4740,363,4377,73.8,88.6,323023.0,8821,14919,0,0,299283.0,68.4
+S0252,2024,A45,Mustang,2800,0.45,no,7186,Local,B,2024-08-31,2024-09-19,19,no,,retailer,district market,no,trader,none,0,1611,89,1522,45.4,47.8,69099.0,3419,4483,0,0,61197.0,40.2
+S0253,2024,A48,Jumla,2451,0.48,no,6874,Fuji,C,2024-09-18,2024-09-19,1,yes,trader came to farm,local trader,farm gate,no,none,none,0,2571,79,2492,31.7,56.2,78996.0,0,0,0,0,78996.0,31.7
+S0254,2024,A06,Mustang,2684,0.27,no,3745,Fuji,B,2024-08-25,2024-09-20,26,no,,retailer,district market,no,none,none,0,1103,70,1033,68.4,74.9,70657.0,2046,3740,0,0,64871.0,62.8
+S0255,2024,A18,Mustang,2878,0.2,no,2432,Golden Delicious,B,2024-08-29,2024-09-20,22,no,,local trader,farm gate,yes,SMS,traditional,22,970,71,899,42.7,64.9,38387.0,0,0,0,640,37747.0,42.0
+S0256,2024,A47,Mustang,3088,0.35,yes,5541,Red Delicious,A,2024-08-23,2024-09-20,28,no,,direct consumer,district market,yes,cooperative notice,none,0,1067,74,993,103.4,87.1,102676.0,2276,3278,0,0,97122.0,97.8
+S0257,2024,A53,Mustang,2640,0.24,no,2578,Red Delicious,B,2024-08-31,2024-09-20,20,no,,wholesaler,district market,no,none,none,0,709,61,648,43.9,60.6,28447.0,1394,2452,0,0,24601.0,38.0
+S0258,2024,A22,Manang,3470,0.36,no,4417,Fuji,B,2024-09-21,2024-09-21,0,yes,needed cash,local trader,farm gate,yes,SMS,none,0,1184,30,1154,45.6,78.7,52622.0,0,0,0,0,52622.0,45.6
+S0259,2024,A31,Mustang,2622,0.32,no,4525,Fuji,A,2024-09-08,2024-09-21,13,no,,retailer,district market,no,none,none,0,1025,68,957,85.8,89.7,82111.0,2236,3999,0,0,75876.0,79.3
+S0260,2024,A45,Mustang,2800,0.45,no,7186,Golden Delicious,A,2024-08-31,2024-09-21,21,no,,local trader,farm gate,no,trader,none,0,2348,80,2268,41.4,72.5,93895.0,0,0,0,0,93895.0,41.4
+S0261,2024,A52,Manang,3090,0.3,yes,3553,Red Delicious,C,2024-09-13,2024-09-21,8,no,,cooperative,Kathmandu wholesale,yes,phone call,none,0,761,64,697,53.2,51.2,37080.0,15948,2816,2429,0,15887.0,22.8
+S0262,2024,A20,Manang,3290,0.37,no,5533,Red Delicious,A,2024-09-21,2024-09-22,1,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1290,67,1223,44.0,76.9,53812.0,0,0,0,0,53812.0,44.0
+S0263,2024,A23,Mustang,2723,0.4,yes,5016,Local,B,2024-09-05,2024-09-22,17,no,,cooperative,Kathmandu wholesale,no,neighbour,none,0,1819,106,1713,45.1,46.4,77256.0,31383,5583,4922,0,35368.0,20.6
+S0264,2024,A25,Jumla,2300,0.55,no,8098,Golden Delicious,B,2024-09-07,2024-09-22,15,no,,retailer,district market,no,neighbour,none,0,2467,196,2271,58.1,63.5,131945.0,4550,7090,0,0,120305.0,53.0
+S0265,2024,A43,Mustang,2886,0.13,yes,1377,Local,A,2024-09-02,2024-09-22,20,no,,local trader,farm gate,yes,phone call,traditional,20,500,58,442,41.0,66.1,18122.0,0,0,0,300,17822.0,40.3
+S0266,2024,A15,Jumla,2466,0.75,yes,12843,Red Delicious,A,2024-09-16,2024-09-23,7,yes,debt repayment,cooperative,Kathmandu wholesale,yes,SMS,none,0,4621,334,4287,81.2,84.1,348104.0,109034,14660,22514,0,201896.0,47.1
+S0267,2024,A31,Mustang,2622,0.32,no,4525,Red Delicious,C,2024-09-08,2024-09-23,15,no,,wholesaler,Kathmandu wholesale,no,none,none,0,848,49,799,40.7,49.3,32519.0,15740,2588,2071,0,12120.0,15.2
+S0268,2024,A20,Manang,3290,0.37,no,5533,Fuji,A,2024-09-21,2024-09-24,3,yes,no storage,local trader,farm gate,no,neighbour,none,0,1260,35,1225,51.2,91.0,62720.0,0,0,0,0,62720.0,51.2
+S0269,2024,A20,Manang,3290,0.37,no,5533,Red Delicious,B,2024-09-21,2024-09-24,3,yes,fear of price fall,local trader,farm gate,no,neighbour,none,0,1822,72,1750,41.7,66.4,72975.0,0,0,0,0,72975.0,41.7
+S0270,2024,A20,Manang,3290,0.37,no,5533,Golden Delicious,A,2024-09-21,2024-09-24,3,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1161,25,1136,44.6,75.3,50666.0,0,0,0,0,50666.0,44.6
+S0271,2024,A22,Manang,3470,0.36,no,4417,Red Delicious,A,2024-09-21,2024-09-24,3,yes,needed cash,local trader,farm gate,yes,SMS,none,0,1324,77,1247,49.7,78.7,61976.0,0,0,0,0,61976.0,49.7
+S0272,2024,A52,Manang,3090,0.3,yes,3553,Red Delicious,A,2024-09-13,2024-09-24,11,no,,cooperative,Pokhara wholesale,yes,phone call,none,0,1062,82,980,76.6,84.6,75068.0,18019,3443,4881,0,48725.0,49.7
+S0273,2024,A05,Mustang,2716,1.05,no,17939,Fuji,A,2024-09-02,2024-09-25,23,no,,direct consumer,district market,no,neighbour,none,0,5285,462,4823,90.9,85.6,438411.0,11283,20904,0,0,406224.0,84.2
+S0274,2024,A09,Mustang,2714,0.45,no,7209,Fuji,B,2024-09-05,2024-09-25,20,no,,local trader,farm gate,yes,phone call,none,0,1419,42,1377,52.3,76.8,72017.0,0,0,0,0,72017.0,52.3
+S0275,2024,A26,Jumla,2511,0.44,yes,5697,Red Delicious,C,2024-09-22,2024-09-25,3,yes,debt repayment,local trader,farm gate,yes,phone call,none,0,2829,105,2724,35.9,52.8,97792.0,0,0,0,0,97792.0,35.9
+S0276,2024,A44,Mustang,2704,0.78,no,10573,Fuji,C,2024-09-06,2024-09-25,19,no,,wholesaler,Pokhara wholesale,yes,SMS,none,0,5034,452,4582,52.6,57.4,241013.0,56583,19813,15887,0,148730.0,32.5
+S0277,2024,A52,Manang,3090,0.3,yes,3553,Red Delicious,B,2024-09-13,2024-09-25,12,no,,cooperative,Pokhara wholesale,yes,phone call,none,0,695,46,649,56.3,66.3,36539.0,11000,2210,2348,0,20981.0,32.3
+S0278,2024,A11,Jumla,2543,0.22,no,3239,Golden Delicious,B,2024-09-23,2024-09-26,3,yes,no storage,local trader,farm gate,yes,phone call,none,0,1805,38,1767,33.2,58.3,58664.0,0,0,0,0,58664.0,33.2
+S0279,2024,A41,Jumla,2382,0.26,no,2915,Red Delicious,B,2024-09-14,2024-09-26,12,no,,wholesaler,Pokhara wholesale,no,none,traditional,12,767,81,686,59.1,68.6,40543.0,16429,2641,2720,276,18477.0,26.9
+S0280,2024,A03,Jumla,2364,0.2,yes,3338,Fuji,C,2024-09-13,2024-09-27,14,no,,direct consumer,district market,yes,SMS,none,0,861,50,811,64.1,58.0,51985.0,1648,2640,0,0,47697.0,58.8
+S0281,2024,A28,Jumla,2717,0.65,yes,7536,Golden Delicious,A,2024-09-15,2024-09-27,12,no,,local trader,farm gate,no,trader,traditional,12,4275,543,3732,49.7,76.1,185480.0,0,0,0,1539,183941.0,49.3
+S0282,2024,A28,Jumla,2717,0.65,yes,7536,Local,C,2024-09-15,2024-09-27,12,no,,cooperative,Pokhara wholesale,no,trader,none,0,3261,168,3093,29.5,36.2,91244.0,69941,9807,5772,0,5724.0,1.9
+S0283,2024,A29,Manang,3224,0.28,yes,4273,Fuji,A,2024-09-26,2024-09-28,2,yes,debt repayment,cooperative,Pokhara wholesale,yes,phone call,none,0,2534,206,2328,75.9,89.6,176695.0,39928,6638,11540,0,118589.0,50.9
+S0284,2024,A54,Mustang,2866,0.4,no,6513,Red Delicious,A,2024-08-22,2024-09-28,37,no,,wholesaler,Kathmandu wholesale,no,trader,traditional,37,1947,187,1760,69.5,82.0,122320.0,36682,5715,8119,2161,69643.0,39.6
+S0285,2024,A10,Manang,3066,0.24,no,3199,Fuji,C,2024-09-24,2024-09-29,5,yes,needed cash,local trader,farm gate,yes,phone call,none,0,691,33,658,34.9,55.9,22964.0,0,0,0,0,22964.0,34.9
+S0286,2024,A35,Manang,3494,1.5,yes,20056,Golden Delicious,B,2024-09-24,2024-09-29,5,yes,trader came to farm,cooperative,Kathmandu wholesale,yes,cooperative notice,none,0,7603,393,7210,52.6,60.4,379246.0,154145,27869,23995,0,173237.0,24.0
+S0287,2024,A51,Manang,3248,0.47,yes,7032,Fuji,B,2024-09-17,2024-09-29,12,no,,cooperative,Kathmandu wholesale,yes,phone call,none,0,1342,111,1231,73.1,77.1,89986.0,30604,3448,5886,0,50048.0,40.7
+S0288,2024,A29,Manang,3224,0.28,yes,4273,Red Delicious,B,2024-09-26,2024-09-30,4,yes,no storage,cooperative,Pokhara wholesale,yes,phone call,none,0,1739,105,1634,64.7,69.6,105720.0,28081,4606,6751,0,66282.0,40.6
+S0289,2024,A57,Manang,3003,0.97,no,13791,Fuji,C,2024-09-28,2024-09-30,2,yes,trader came to farm,local trader,farm gate,yes,cooperative notice,none,0,3270,156,3114,34.1,56.6,106187.0,0,0,0,0,106187.0,34.1
+S0290,2024,A09,Mustang,2714,0.45,no,7209,Golden Delicious,C,2024-09-05,2024-10-01,26,no,,local trader,farm gate,yes,phone call,none,0,2459,77,2382,28.6,44.6,68125.0,0,0,0,0,68125.0,28.6
+S0291,2024,A23,Mustang,2723,0.4,yes,5016,Local,C,2024-09-05,2024-10-01,26,no,,cooperative,Pokhara wholesale,no,neighbour,none,0,1805,157,1648,29.5,36.9,48616.0,20462,6275,3195,0,18684.0,11.3
+S0292,2024,A51,Manang,3248,0.47,yes,7032,Fuji,B,2024-09-17,2024-10-01,14,no,,cooperative,Kathmandu wholesale,yes,phone call,none,0,2392,166,2226,72.1,76.3,160495.0,52823,9275,10348,0,88049.0,39.6
+S0293,2024,A10,Manang,3066,0.24,no,3199,Golden Delicious,C,2024-09-24,2024-10-02,8,no,,retailer,district market,yes,phone call,none,0,661,53,608,49.5,49.4,30096.0,1401,2228,0,0,26467.0,43.5
+S0294,2024,A46,Jumla,2813,0.63,no,9481,Red Delicious,A,2024-09-19,2024-10-02,13,no,,wholesaler,Pokhara wholesale,no,trader,none,0,2659,172,2487,70.1,86.6,174339.0,54812,8765,11184,0,99578.0,40.0
+S0295,2024,A25,Jumla,2300,0.55,no,8098,Fuji,B,2024-09-07,2024-10-03,26,no,,local trader,farm gate,no,neighbour,none,0,3162,130,3032,49.0,77.6,148568.0,0,0,0,0,148568.0,49.0
+S0296,2024,A42,Manang,3192,0.57,no,9664,Red Delicious,B,2024-09-13,2024-10-03,20,no,,wholesaler,district market,no,neighbour,none,0,2919,226,2693,51.3,64.7,138151.0,5852,8505,0,0,123794.0,46.0
+S0297,2024,A24,Mustang,2614,0.67,no,7711,Fuji,A,2024-09-04,2024-10-04,30,no,,retailer,district market,no,trader,cold store,30,1730,123,1607,88.9,92.2,142862.0,3440,4577,0,6228,128617.0,80.0
+S0298,2024,A52,Manang,3090,0.3,yes,3553,Golden Delicious,A,2024-09-13,2024-10-04,21,no,,cooperative,Pokhara wholesale,yes,phone call,none,0,1035,78,957,61.1,73.9,58473.0,14951,3055,3794,0,36673.0,38.3
+S0299,2024,A14,Jumla,2826,0.37,no,5804,Fuji,B,2024-09-09,2024-10-05,26,no,,local trader,farm gate,no,neighbour,traditional,26,2356,122,2234,50.9,81.9,113711.0,0,0,0,1838,111873.0,50.1
+S0300,2024,A15,Jumla,2466,0.75,yes,12843,Red Delicious,A,2024-09-16,2024-10-05,19,no,,wholesaler,Pokhara wholesale,yes,SMS,none,0,3889,229,3660,80.4,87.6,294264.0,80261,13713,18761,0,181529.0,49.6
+S0301,2024,A40,Jumla,2636,1.05,no,16805,Fuji,C,2024-09-12,2024-10-05,23,no,,local trader,farm gate,no,none,none,0,6171,169,6002,37.3,58.3,223875.0,0,0,0,0,223875.0,37.3
+S0302,2024,A42,Manang,3192,0.57,no,9664,Golden Delicious,A,2024-09-13,2024-10-05,22,no,,local trader,farm gate,no,neighbour,traditional,22,3999,391,3608,42.3,69.9,152618.0,0,0,0,2639,149979.0,41.6
+S0303,2024,A44,Mustang,2704,0.78,no,10573,Fuji,B,2024-09-06,2024-10-05,29,no,,wholesaler,Kathmandu wholesale,yes,SMS,none,0,5539,386,5153,71.9,77.6,370501.0,96318,20956,23895,0,229332.0,44.5
+S0304,2024,A14,Jumla,2826,0.37,no,5804,Local,B,2024-09-09,2024-10-06,27,no,,retailer,district market,no,neighbour,none,0,2080,162,1918,44.4,48.9,85159.0,3861,6006,0,0,75292.0,39.3
+S0305,2024,A58,Manang,3374,0.37,no,4532,Local,C,2024-09-10,2024-10-06,26,no,,local trader,farm gate,yes,SMS,none,0,1343,39,1304,27.8,39.6,36251.0,0,0,0,0,36251.0,27.8
+S0306,2024,A10,Manang,3066,0.24,no,3199,Red Delicious,C,2024-09-24,2024-10-07,13,no,,local trader,farm gate,yes,phone call,none,0,819,24,795,34.2,50.1,27189.0,0,0,0,0,27189.0,34.2
+S0307,2024,A33,Jumla,2899,0.23,no,2534,Golden Delicious,B,2024-09-16,2024-10-07,21,no,,wholesaler,Kathmandu wholesale,yes,phone call,none,0,1125,61,1064,57.0,64.9,60648.0,32093,4063,3848,0,20644.0,19.4
+S0308,2024,A57,Manang,3003,0.97,no,13791,Local,A,2024-09-28,2024-10-07,9,no,,wholesaler,Pokhara wholesale,yes,cooperative notice,none,0,2353,158,2195,51.0,58.9,111945.0,38959,7995,7200,0,57791.0,26.3
+S0309,2024,A04,Jumla,2456,1.04,no,14097,Red Delicious,B,2024-09-13,2024-10-08,25,no,,direct consumer,district market,yes,cooperative notice,none,0,2980,180,2800,76.5,66.6,214200.0,5623,7704,0,0,200873.0,71.7
+S0310,2024,A26,Jumla,2511,0.44,yes,5697,Fuji,A,2024-09-22,2024-10-08,16,no,,cooperative,Kathmandu wholesale,yes,phone call,none,0,2868,161,2707,85.8,96.6,232261.0,72093,10538,14764,0,134866.0,49.8
+S0311,2024,A27,Jumla,2400,0.47,yes,4989,Fuji,A,2024-09-18,2024-10-08,20,no,,wholesaler,Pokhara wholesale,yes,cooperative notice,none,0,3221,242,2979,71.8,86.7,213892.0,69124,9815,13876,0,121077.0,40.6
+S0312,2024,A54,Mustang,2866,0.4,no,6513,Fuji,B,2024-08-22,2024-10-08,47,no,,retailer,district market,no,trader,traditional,47,1516,178,1338,70.9,80.1,94864.0,3258,5735,0,2138,83733.0,62.6
+S0313,2024,A18,Mustang,2878,0.2,no,2432,Golden Delicious,B,2024-08-29,2024-10-09,41,no,,local trader,farm gate,yes,SMS,traditional,41,524,29,495,43.4,65.7,21483.0,0,0,0,645,20838.0,42.1
+S0314,2024,A51,Manang,3248,0.47,yes,7032,Golden Delicious,C,2024-09-17,2024-10-09,22,no,,local trader,farm gate,yes,phone call,none,0,1879,44,1835,29.4,44.1,53949.0,0,0,0,0,53949.0,29.4
+S0315,2024,A55,Mustang,2634,0.53,no,6009,Local,A,2024-09-08,2024-10-10,32,no,,local trader,farm gate,yes,cooperative notice,traditional,32,3049,250,2799,38.5,60.7,107762.0,0,0,0,2927,104835.0,37.5
+S0316,2024,A15,Jumla,2466,0.75,yes,12843,Golden Delicious,A,2024-09-16,2024-10-11,25,no,,cooperative,Pokhara wholesale,yes,SMS,none,0,4333,254,4079,67.8,77.1,276556.0,92305,15190,17627,0,151434.0,37.1
+S0317,2024,A03,Jumla,2364,0.2,yes,3338,Fuji,A,2024-09-13,2024-10-13,30,no,,retailer,district market,yes,SMS,cold store,30,901,50,851,91.7,94.1,78037.0,1784,2387,0,3244,70622.0,83.0
+S0318,2024,A03,Jumla,2364,0.2,yes,3338,Fuji,A,2024-09-13,2024-10-13,30,no,,cooperative,Pokhara wholesale,yes,SMS,cold store,30,898,52,846,83.4,91.0,70556.0,17251,3313,4494,3233,42265.0,50.0
+S0319,2024,A17,Jumla,2577,0.26,no,3715,Golden Delicious,A,2024-09-11,2024-10-13,32,no,,local trader,farm gate,no,neighbour,cold store,32,1889,51,1838,49.1,76.8,90246.0,0,0,0,7254,82992.0,45.2
+S0320,2024,A39,Jumla,2735,0.74,no,7700,Golden Delicious,A,2024-09-18,2024-10-13,25,no,,wholesaler,Pokhara wholesale,no,none,none,0,3511,307,3204,59.1,76.3,189356.0,72663,13478,12450,0,90765.0,28.3
+S0321,2024,A10,Manang,3066,0.24,no,3199,Local,B,2024-09-24,2024-10-15,21,no,,wholesaler,district market,yes,phone call,traditional,21,1028,151,877,39.8,47.7,34905.0,2096,3050,0,648,29111.0,33.2
+S0322,2024,A11,Jumla,2543,0.22,no,3239,Red Delicious,B,2024-09-23,2024-10-15,22,no,,direct consumer,district market,yes,phone call,none,0,1434,115,1319,80.7,69.6,106443.0,2622,5540,0,0,98281.0,74.5
+S0323,2024,A24,Mustang,2614,0.67,no,7711,Red Delicious,A,2024-09-04,2024-10-15,41,no,,retailer,district market,no,trader,cold store,41,1991,122,1869,69.3,80.4,129522.0,4129,6206,0,9796,109391.0,58.5
+S0324,2024,A27,Jumla,2400,0.47,yes,4989,Golden Delicious,B,2024-09-18,2024-10-17,29,no,,wholesaler,Pokhara wholesale,yes,cooperative notice,none,0,1768,139,1629,53.3,64.9,86826.0,32756,6841,5654,0,41575.0,25.5
+S0325,2024,A35,Manang,3494,1.5,yes,20056,Fuji,A,2024-09-24,2024-10-17,23,no,,cooperative,Pokhara wholesale,yes,cooperative notice,none,0,12453,812,11641,78.0,92.8,907998.0,206818,38240,58280,0,604660.0,51.9
+S0326,2024,A24,Mustang,2614,0.67,no,7711,Red Delicious,A,2024-09-04,2024-09-01,-3,no,,wholesaler,Pokhara wholesale,no,trader,cold store,44,1990,135,1855,72.1,86.2,133746.0,21782,6039,8609,10507,86809.0,46.8
+S0327,2024,A57,Manang,3003,0.97,no,13791,Local,A,2024-09-28,2024-10-24,26,no,,wholesaler,district market,yes,cooperative notice,none,0,4044,280,3764,53.4,62.7,200998.0,8180,15949,0,0,176869.0,47.0
+S0328,2024,A57,Manang,3003,0.97,no,13791,Red Delicious,A,2024-09-28,2024-10-26,28,no,,local trader,farm gate,yes,cooperative notice,none,0,4124,193,3931,61.4,90.3,241363.0,0,0,0,0,241363.0,61.4
+S0329,2024,A60,Mustang,2681,0.37,no,6350,Local,A,2024-09-01,2024-10-27,56,no,,retailer,district market,yes,phone call,traditional,56,2693,222,2471,64.2,66.6,158638.0,5844,8216,0,4524,140054.0,56.7
+S0330,2024,A12,Jumla,2782,0.39,no,5905,Fuji,B,2024-09-21,2024-10-29,38,no,,local trader,farm gate,no,neighbour,cold store,38,2483,74,2409,52.5,82.4,126472.0,0,0,0,11322,115150.0,47.8
+S0331,2024,A46,Jumla,2813,0.63,no,9481,Fuji,B,2024-09-19,2024-10-29,40,no,,retailer,district market,no,trader,traditional,40,3323,375,2948,66.4,72.4,195747.0,6112,9388,0,3988,176259.0,59.8
+S0332,2024,A38,Jumla,2559,0.6,no,9721,Fuji,A,2024-09-11,2024-10-30,49,no,,local trader,farm gate,no,neighbour,traditional,49,2385,247,2138,54.6,86.4,116735.0,0,0,0,3506,113229.0,53.0
+S0333,2024,A46,Jumla,2813,0.63,no,9481,Golden Delicious,A,2024-09-19,2024-11-01,43,no,,local trader,farm gate,no,trader,traditional,43,3499,351,3148,54.2,91.2,170622.0,0,0,0,4514,166108.0,52.8
+S0334,2024,A39,Jumla,2735,0.74,no,7700,Local,B,2024-09-18,2024-11-02,45,no,,local trader,farm gate,no,none,traditional,45,4189,456,3733,36.7,56.6,137001.0,0,0,0,5655,131346.0,35.2
+S0335,2024,A07,Mustang,2694,0.48,no,6008,Fuji,B,2024-09-06,2024-11-03,58,no,,wholesaler,district market,no,neighbour,traditional,58,3859,346,3513,56.3,76.3,197782.0,7708,11558,0,6715,171801.0,48.9
+S0336,2024,A38,Jumla,2559,0.6,no,9721,Fuji,A,2024-09-11,2024-11-03,53,no,,wholesaler,Pokhara wholesale,no,neighbour,traditional,53,2204,357,1847,79.8,97.4,147391.0,45032,5984,10553,3504,82318.0,44.6
+S0337,2024,A13,Manang,3342,0.22,yes,3216,Red Delicious,B,2024-09-16,2024-11-10,55,no,,cooperative,Kathmandu wholesale,yes,phone call,cold store,55,1185,88,1097,71.6,76.6,78545.0,26263,3378,5091,7821,35992.0,32.8
+S0338,2024,A03,Jumla,2364,0.2,yes,3338,Red Delicious,B,2024-09-13,2024-11-15,63,no,,cooperative,Pokhara wholesale,yes,SMS,cold store,63,678,38,640,75.4,83.0,48256.0,13045,2408,3067,5126,24610.0,38.5
+S0339,2024,A22,Manang,3470,0.36,no,4417,Fuji,B,2024-09-21,2024-11-16,56,no,,wholesaler,district market,yes,SMS,traditional,56,1909,254,1655,65.7,89.0,108734.0,4153,5298,0,3207,96076.0,58.1
+S0340,2024,A40,Jumla,2636,1.05,no,16805,Local,A,2024-09-12,2024-11-20,69,no,,wholesaler,district market,no,none,cold store,69,10634,702,9932,59.3,75.6,588968.0,21564,37701,0,88050,441653.0,44.5
+S0341,2024,A50,Jumla,2637,0.23,yes,3543,Fuji,B,2024-09-20,2024-11-20,61,no,,cooperative,Pokhara wholesale,yes,cooperative notice,cold store,61,1268,99,1169,77.8,84.8,90948.0,26300,4234,5919,9282,45213.0,38.7
+S0342,2024,A50,Jumla,2637,0.23,yes,3543,Red Delicious,B,2024-09-20,2024-11-21,62,no,,cooperative,Pokhara wholesale,yes,cooperative notice,cold store,62,2275,160,2115,73.8,83.1,156087.0,44722,6316,10074,16926,78049.0,36.9
+S0343,2024,A49,Mustang,2739,0.3,no,3938,Red Delicious,B,2024-08-21,2024-12-04,105,no,,wholesaler,Pokhara wholesale,no,neighbour,cold store,105,749,48,701,71.7,86.8,50262.0,8605,1948,3222,9437,27050.0,38.6
+S0344,2024,A32,Jumla,2743,1.21,no,13474,Red Delicious,A,2024-09-10,2024-12-10,91,no,,wholesaler,Pokhara wholesale,no,trader,cold store,91,3393,241,3152,73.2,101.4,230726.0,73206,10809,14902,37052,94757.0,30.1
+S0345,2024,A24,Mustang,2614,0.67,no,7711,Fuji,A,2024-09-04,2024-12-15,102,no,,local trader,farm gate,no,trader,cold store,102,2000,41,1959,66.0,115.2,129294.0,0,0,0,24480,104814.0,53.5
+S0346,2024,A12,Jumla,2782,0.39,no,5905,Red Delicious,A,2024-09-21,2024-12-19,89,no,,direct consumer,district market,no,neighbour,cold store,89,3422,252,3170,113.7,105.7,360429.0,7156,12158,0,36547,304568.0,96.1
+S0347,2024,A13,Manang,3342,0.22,yes,3216,Fuji,B,2024-09-16,2024-12-22,97,no,,local trader,farm gate,yes,phone call,cold store,97,833,32,801,61.0,94.2,48861.0,0,0,0,9696,39165.0,48.9
+S0348,2024,A13,Manang,3342,0.22,yes,3216,Red Delicious,B,2024-09-16,2024-12-23,98,no,,cooperative,Kathmandu wholesale,yes,phone call,cold store,98,1198,74,1124,86.9,86.2,97676.0,25058,3984,6246,14088,48300.0,43.0
+S0349,2024,A17,Jumla,2577,0.26,no,3715,Red Delicious,A,2024-09-11,2025-01-06,117,no,,local trader,farm gate,no,neighbour,cold store,117,1826,84,1742,67.6,115.7,117759.0,0,0,0,25637,92122.0,52.9
+S0350,2024,A48,Jumla,2451,0.48,no,6874,Fuji,A,2024-09-18,2025-01-07,111,no,,local trader,farm gate,no,none,cold store,111,4303,156,4147,73.1,124.1,303146.0,0,0,0,57316,245830.0,59.3
+S0351,2025,A24,Mustang,2614,0.67,no,7542,Fuji,C,2025-08-20,2025-08-17,-3,yes,trader came to farm,local trader,farm gate,yes,phone call,none,0,2698,59,2639,37.8,63.5,99754.0,0,0,0,0,99754.0,37.8
+S0352,2025,A36,Mustang,2726,0.54,no,6357,Golden Delicious,A,2025-08-20,2025-08-20,0,yes,needed cash,local trader,farm gate,no,neighbour,none,0,4090,194,3896,53.4,95.4,208046.0,0,0,0,0,208046.0,53.4
+S0353,2025,A16,Mustang,2994,0.57,yes,5918,Red Delicious,C,2025-08-21,2025-08-22,1,yes,no storage,local trader,farm gate,yes,phone call,none,0,1196,58,1138,37.0,57.0,42106.0,0,0,0,0,42106.0,37.0
+S0354,2025,A36,Mustang,2726,0.54,no,6357,Fuji,A,2025-08-20,2025-08-23,3,yes,needed cash,local trader,farm gate,no,neighbour,none,0,2267,77,2190,66.5,113.1,145635.0,0,0,0,0,145635.0,66.5
+S0355,2025,A53,Mustang,2640,0.24,no,2250,Red Delicious,B,2025-08-23,2025-08-23,0,yes,needed cash,local trader,farm gate,no,neighbour,none,0,711,39,672,47.0,80.0,31584.0,0,0,0,0,31584.0,47.0
+S0356,2025,A05,Mustang,2716,1.05,no,9605,Red Delicious,A,2025-08-22,2025-08-24,2,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,1688,57,1631,64.6,99.7,105363.0,0,0,0,0,105363.0,64.6
+S0357,2025,A05,Mustang,2716,1.05,no,9605,Fuji,A,2025-08-22,2025-08-25,3,yes,no storage,local trader,farm gate,no,neighbour,none,0,2276,47,2229,60.7,109.5,135300.0,0,0,0,0,135300.0,60.7
+S0358,2025,A47,Mustang,3088,0.35,yes,4209,Fuji,A,2025-08-21,2025-08-25,4,yes,needed cash,cooperative,Pokhara wholesale,yes,phone call,none,0,2004,124,1880,108.4,123.9,203792.0,26452,7303,13034,0,157003.0,83.5
+S0359,2025,A54,Mustang,2866,0.4,no,5212,Fuji,B,2025-08-25,2025-08-25,0,yes,needed cash,local trader,farm gate,yes,cooperative notice,none,0,2382,50,2332,62.2,97.8,145050.0,0,0,0,0,145050.0,62.2
+S0360,2025,A07,Mustang,2694,0.48,no,5314,Red Delicious,C,2025-08-26,2025-08-26,0,yes,fear of price fall,local trader,farm gate,no,trader,none,0,3268,179,3089,31.2,57.8,96377.0,0,0,0,0,96377.0,31.2
+S0361,2025,A16,Mustang,2994,0.57,yes,5918,Golden Delicious,B,2025-08-21,2025-08-26,5,yes,fear of price fall,wholesaler,Pokhara wholesale,yes,phone call,none,0,1744,121,1623,68.0,78.7,110364.0,19314,6481,7116,0,77453.0,47.7
+S0362,2025,A05,Mustang,2716,1.05,no,9605,Golden Delicious,A,2025-08-22,2025-08-27,5,yes,trader came to farm,local trader,farm gate,no,neighbour,none,0,2456,133,2323,50.4,87.0,117079.0,0,0,0,0,117079.0,50.4
+S0363,2025,A31,Mustang,2622,0.32,no,4396,Golden Delicious,B,2025-08-27,2025-08-27,0,yes,debt repayment,local trader,farm gate,no,trader,none,0,2512,50,2462,41.8,75.0,102912.0,0,0,0,0,102912.0,41.8
+S0364,2025,A47,Mustang,3088,0.35,yes,4209,Local,A,2025-08-21,2025-08-27,6,yes,trader came to farm,local trader,farm gate,yes,phone call,none,0,2205,63,2142,49.2,76.9,105386.0,0,0,0,0,105386.0,49.2
+S0365,2025,A53,Mustang,2640,0.24,no,2250,Local,C,2025-08-23,2025-08-27,4,yes,no storage,local trader,farm gate,no,neighbour,none,0,549,25,524,26.2,46.1,13729.0,0,0,0,0,13729.0,26.2
+S0366,2025,A16,Mustang,2994,0.57,yes,5918,Local,A,2025-08-21,2025-08-28,7,yes,no storage,cooperative,Kathmandu wholesale,yes,phone call,none,0,1698,133,1565,66.9,73.4,104699.0,33118,4555,6816,0,60210.0,38.5
+S0367,2025,A54,Mustang,2866,0.4,no,5212,Golden Delicious,B,2025-08-25,2025-08-30,5,yes,no storage,local trader,farm gate,yes,cooperative notice,none,0,2830,127,2703,46.6,81.9,125960.0,0,0,0,0,125960.0,46.6
+S0368,2025,A60,Mustang,2681,0.37,no,5532,Golden Delicious,C,2025-08-25,2025-08-30,5,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1916,94,1822,32.1,54.2,58486.0,0,0,0,0,58486.0,32.1
+S0369,2025,A60,Mustang,2681,0.37,no,5532,Golden Delicious,C,2025-08-25,2025-08-30,5,yes,no storage,local trader,farm gate,no,neighbour,none,0,1417,63,1354,31.8,56.4,43057.0,0,0,0,0,43057.0,31.8
+S0370,2025,A23,Mustang,2723,0.4,yes,4924,Red Delicious,A,2025-08-31,2025-08-31,0,yes,no storage,cooperative,Pokhara wholesale,no,neighbour,none,0,2455,183,2272,82.8,99.8,188122.0,26747,9585,12196,0,139594.0,61.4
+S0371,2025,A37,Mustang,2850,0.93,no,12519,Red Delicious,B,2025-08-28,2025-09-01,4,yes,no storage,local trader,farm gate,no,none,none,0,2910,154,2756,47.0,81.4,129532.0,0,0,0,0,129532.0,47.0
+S0372,2025,A37,Mustang,2850,0.93,no,12519,Local,B,2025-08-28,2025-09-01,4,yes,needed cash,local trader,farm gate,no,none,none,0,2968,162,2806,34.7,61.3,97368.0,0,0,0,0,97368.0,34.7
+S0373,2025,A53,Mustang,2640,0.24,no,2250,Red Delicious,A,2025-08-23,2025-09-01,9,no,,direct consumer,district market,no,neighbour,none,0,423,32,391,105.5,93.0,41250.0,860,1112,0,0,39278.0,100.5
+S0374,2025,A45,Mustang,2800,0.45,no,4903,Golden Delicious,B,2025-08-30,2025-09-02,3,yes,no storage,local trader,farm gate,no,neighbour,none,0,1179,49,1130,41.4,68.8,46782.0,0,0,0,0,46782.0,41.4
+S0375,2025,A56,Mustang,2841,0.37,yes,5035,Red Delicious,B,2025-08-30,2025-09-02,3,yes,trader came to farm,cooperative,Pokhara wholesale,yes,phone call,none,0,1355,119,1236,71.5,78.3,88374.0,14766,3504,5813,0,64291.0,52.0
+S0376,2025,A05,Mustang,2716,1.05,no,9605,Fuji,A,2025-08-22,2025-09-03,12,no,,wholesaler,Kathmandu wholesale,no,neighbour,none,0,3185,189,2996,86.1,102.5,257956.0,52142,11926,16454,0,177434.0,59.2
+S0377,2025,A07,Mustang,2694,0.48,no,5314,Golden Delicious,C,2025-08-26,2025-09-03,8,no,,local trader,farm gate,no,trader,none,0,2046,117,1929,35.1,59.0,67708.0,0,0,0,0,67708.0,35.1
+S0378,2025,A45,Mustang,2800,0.45,no,4903,Local,B,2025-08-30,2025-09-03,4,yes,no storage,local trader,farm gate,no,neighbour,none,0,1897,108,1789,30.4,58.1,54386.0,0,0,0,0,54386.0,30.4
+S0379,2025,A08,Mustang,2644,0.7,no,7179,Fuji,C,2025-09-02,2025-09-04,2,yes,trader came to farm,local trader,farm gate,no,none,none,0,3051,178,2873,35.6,67.8,102279.0,0,0,0,0,102279.0,35.6
+S0380,2025,A56,Mustang,2841,0.37,yes,5035,Red Delicious,B,2025-08-30,2025-09-04,5,yes,needed cash,cooperative,Pokhara wholesale,yes,phone call,none,0,921,62,859,71.3,80.0,61247.0,11252,3446,3940,0,42609.0,49.6
+S0381,2025,A59,Mustang,2825,0.9,no,8553,Red Delicious,A,2025-09-03,2025-09-04,1,yes,no storage,local trader,farm gate,no,none,none,0,1998,52,1946,60.1,98.9,116955.0,0,0,0,0,116955.0,60.1
+S0382,2025,A31,Mustang,2622,0.32,no,4396,Local,B,2025-08-27,2025-09-05,9,no,,wholesaler,Kathmandu wholesale,no,trader,none,0,1884,138,1746,42.0,54.3,73332.0,30792,4828,4748,0,32964.0,18.9
+S0383,2025,A55,Mustang,2634,0.53,no,6855,Local,A,2025-09-03,2025-09-05,2,yes,no storage,local trader,farm gate,no,trader,none,0,3765,155,3610,39.4,67.8,142234.0,0,0,0,0,142234.0,39.4
+S0384,2025,A44,Mustang,2704,0.78,no,10392,Golden Delicious,B,2025-08-30,2025-09-07,8,no,,wholesaler,Kathmandu wholesale,no,neighbour,none,0,5827,332,5495,57.9,69.0,318160.0,103488,16213,20243,0,178216.0,32.4
+S0385,2025,A08,Mustang,2644,0.7,no,7179,Red Delicious,B,2025-09-02,2025-09-08,6,yes,needed cash,retailer,district market,no,none,none,0,4128,234,3894,62.6,73.5,243764.0,7714,11200,0,0,224850.0,57.7
+S0386,2025,A09,Mustang,2714,0.45,no,5496,Fuji,B,2025-09-06,2025-09-08,2,yes,trader came to farm,local trader,farm gate,no,none,none,0,1137,29,1108,51.4,82.3,56951.0,0,0,0,0,56951.0,51.4
+S0387,2025,A09,Mustang,2714,0.45,no,5496,Fuji,A,2025-09-06,2025-09-09,3,yes,trader came to farm,local trader,farm gate,no,none,none,0,1250,47,1203,61.1,100.8,73503.0,0,0,0,0,73503.0,61.1
+S0388,2025,A01,Mustang,2935,0.4,no,3973,Fuji,A,2025-09-08,2025-09-10,2,yes,no storage,local trader,farm gate,no,trader,none,0,1432,77,1355,61.6,107.3,83468.0,0,0,0,0,83468.0,61.6
+S0389,2025,A06,Mustang,2684,0.27,no,3120,Local,B,2025-09-06,2025-09-10,4,yes,needed cash,local trader,farm gate,yes,phone call,none,0,1486,55,1431,35.0,56.2,50085.0,0,0,0,0,50085.0,35.0
+S0390,2025,A18,Mustang,2878,0.2,no,2214,Red Delicious,A,2025-09-04,2025-09-10,6,yes,no storage,retailer,district market,no,none,none,0,1021,88,933,92.7,98.7,86489.0,1991,3951,0,0,80547.0,86.3
+S0391,2025,A30,Mustang,2653,0.82,no,9821,Fuji,B,2025-09-06,2025-09-10,4,yes,needed cash,local trader,farm gate,no,none,none,0,1857,48,1809,46.2,81.7,83576.0,0,0,0,0,83576.0,46.2
+S0392,2025,A60,Mustang,2681,0.37,no,5532,Fuji,C,2025-08-25,2025-09-10,16,no,,retailer,district market,no,neighbour,none,0,2199,154,2045,48.1,57.8,98364.0,4729,7607,0,0,86028.0,42.1
+S0393,2025,A30,Mustang,2653,0.82,no,9821,Local,B,2025-09-06,2025-09-11,5,yes,trader came to farm,local trader,farm gate,no,none,none,0,1748,43,1705,33.9,56.5,57800.0,0,0,0,0,57800.0,33.9
+S0394,2025,A53,Mustang,2640,0.24,no,2250,Red Delicious,B,2025-08-23,2025-09-11,19,no,,wholesaler,district market,no,neighbour,none,0,567,45,522,63.6,82.4,33199.0,1242,1708,0,0,30249.0,57.9
+S0395,2025,A26,Jumla,2511,0.44,yes,4129,Fuji,A,2025-09-09,2025-09-12,3,yes,no storage,cooperative,Kathmandu wholesale,no,trader,none,0,751,42,709,89.7,107.8,63597.0,18389,2143,4042,0,39023.0,55.0
+S0396,2025,A26,Jumla,2511,0.44,yes,4129,Red Delicious,A,2025-09-09,2025-09-12,3,yes,no storage,cooperative,Pokhara wholesale,no,trader,none,0,863,48,815,74.2,92.4,60473.0,16194,3344,3842,0,37093.0,45.5
+S0397,2025,A26,Jumla,2511,0.44,yes,4129,Fuji,C,2025-09-09,2025-09-12,3,yes,fear of price fall,local trader,farm gate,no,trader,none,0,1231,52,1179,43.2,69.0,50933.0,0,0,0,0,50933.0,43.2
+S0398,2025,A38,Jumla,2559,0.6,no,6102,Fuji,A,2025-09-12,2025-09-12,0,yes,trader came to farm,local trader,farm gate,yes,cooperative notice,none,0,1975,86,1889,67.5,108.4,127508.0,0,0,0,0,127508.0,67.5
+S0399,2025,A16,Mustang,2994,0.57,yes,5918,Red Delicious,A,2025-08-21,2025-09-13,23,no,,cooperative,Pokhara wholesale,yes,phone call,none,0,1280,64,1216,86.8,96.0,105549.0,14451,4771,6666,0,79661.0,65.5
+S0400,2025,A19,Mustang,2666,0.55,no,5331,Red Delicious,B,2025-09-08,2025-09-13,5,yes,no storage,wholesaler,district market,yes,SMS,none,0,2976,165,2811,63.0,81.5,177093.0,5402,10031,0,0,161660.0,57.5
+S0401,2025,A50,Jumla,2637,0.23,yes,2620,Fuji,C,2025-09-07,2025-09-13,6,yes,debt repayment,retailer,district market,yes,SMS,none,0,650,39,611,56.2,60.7,34338.0,1388,2060,0,0,30890.0,50.6
+S0402,2025,A28,Jumla,2717,0.65,yes,9441,Fuji,B,2025-09-11,2025-09-14,3,yes,needed cash,cooperative,Kathmandu wholesale,yes,cooperative notice,none,0,4017,248,3769,79.5,91.0,299636.0,101075,11828,19161,0,167572.0,44.5
+S0403,2025,A56,Mustang,2841,0.37,yes,5035,Red Delicious,B,2025-08-30,2025-09-14,15,no,,local trader,farm gate,yes,phone call,none,0,1752,84,1668,48.2,73.3,80398.0,0,0,0,0,80398.0,48.2
+S0404,2025,A02,Jumla,2621,0.56,no,7648,Golden Delicious,A,2025-09-12,2025-09-15,3,yes,needed cash,local trader,farm gate,no,trader,none,0,1837,96,1741,50.7,91.7,88269.0,0,0,0,0,88269.0,50.7
+S0405,2025,A17,Jumla,2577,0.26,no,3439,Golden Delicious,C,2025-09-11,2025-09-15,4,yes,needed cash,local trader,farm gate,no,trader,none,0,820,33,787,31.6,54.9,24869.0,0,0,0,0,24869.0,31.6
+S0406,2025,A59,Mustang,2825,0.9,no,8553,Red Delicious,A,2025-09-03,2025-09-15,12,no,,direct consumer,district market,no,none,traditional,12,1937,176,1761,106.2,91.3,187018.0,3711,6051,0,697,176559.0,100.3
+S0407,2025,A02,Jumla,2621,0.56,no,7648,Red Delicious,B,2025-09-12,2025-09-16,4,yes,fear of price fall,local trader,farm gate,no,trader,none,0,3491,196,3295,43.5,76.3,143332.0,0,0,0,0,143332.0,43.5
+S0408,2025,A15,Jumla,2466,0.75,yes,7655,Red Delicious,A,2025-09-14,2025-09-16,2,yes,no storage,local trader,farm gate,no,neighbour,none,0,2526,77,2449,50.9,93.7,124654.0,0,0,0,0,124654.0,50.9
+S0409,2025,A18,Mustang,2878,0.2,no,2214,Local,A,2025-09-04,2025-09-16,12,no,,local trader,farm gate,no,none,none,0,1193,28,1165,44.0,72.1,51260.0,0,0,0,0,51260.0,44.0
+S0410,2025,A38,Jumla,2559,0.6,no,6102,Fuji,B,2025-09-12,2025-09-16,4,yes,no storage,local trader,farm gate,yes,cooperative notice,none,0,1848,44,1804,51.5,83.0,92906.0,0,0,0,0,92906.0,51.5
+S0411,2025,A17,Jumla,2577,0.26,no,3439,Golden Delicious,A,2025-09-11,2025-09-17,6,yes,no storage,wholesaler,Pokhara wholesale,no,trader,none,0,1064,64,1000,62.4,86.4,62400.0,20230,3247,3984,0,34939.0,34.9
+S0412,2025,A25,Jumla,2300,0.55,no,6450,Golden Delicious,C,2025-09-10,2025-09-17,7,yes,needed cash,retailer,district market,no,none,none,0,1235,107,1128,53.0,55.9,59784.0,2528,3997,0,0,53259.0,47.2
+S0413,2025,A25,Jumla,2300,0.55,no,6450,Golden Delicious,C,2025-09-10,2025-09-17,7,yes,no storage,local trader,farm gate,no,none,none,0,1331,27,1304,34.2,54.0,44597.0,0,0,0,0,44597.0,34.2
+S0414,2025,A27,Jumla,2400,0.47,yes,4790,Golden Delicious,B,2025-09-17,2025-09-17,0,yes,no storage,local trader,farm gate,yes,phone call,none,0,3100,67,3033,44.9,70.9,136182.0,0,0,0,0,136182.0,44.9
+S0415,2025,A44,Mustang,2704,0.78,no,10392,Red Delicious,B,2025-08-30,2025-09-17,18,no,,wholesaler,district market,no,neighbour,none,0,4565,335,4230,61.1,77.2,258453.0,9961,14412,0,0,234080.0,55.3
+S0416,2025,A15,Jumla,2466,0.75,yes,7655,Golden Delicious,B,2025-09-14,2025-09-18,4,yes,no storage,wholesaler,district market,no,neighbour,none,0,3249,192,3057,54.5,70.5,166606.0,6631,12060,0,0,147915.0,48.4
+S0417,2025,A21,Mustang,2751,0.36,no,4611,Fuji,B,2025-09-07,2025-09-18,11,no,,retailer,district market,no,trader,none,0,2107,142,1965,73.9,83.8,145214.0,4341,5583,0,0,135290.0,68.8
+S0418,2025,A28,Jumla,2717,0.65,yes,9441,Golden Delicious,C,2025-09-11,2025-09-18,7,yes,needed cash,direct consumer,district market,yes,cooperative notice,none,0,3372,293,3079,59.2,50.9,182277.0,6351,9112,0,0,166814.0,54.2
+S0419,2025,A45,Mustang,2800,0.45,no,4903,Red Delicious,C,2025-08-30,2025-09-18,19,no,,wholesaler,Pokhara wholesale,no,neighbour,none,0,1827,157,1670,47.4,58.0,79158.0,23586,7013,5196,0,43363.0,26.0
+S0420,2025,A52,Manang,3090,0.3,yes,3336,Local,B,2025-09-16,2025-09-18,2,yes,needed cash,cooperative,Kathmandu wholesale,no,none,none,0,874,53,821,56.1,58.6,46058.0,19653,3377,2942,0,20086.0,24.5
+S0421,2025,A43,Mustang,2886,0.13,yes,1708,Red Delicious,C,2025-08-30,2025-09-19,20,no,,direct consumer,district market,yes,SMS,none,0,935,83,852,69.6,60.8,59299.0,1740,2723,0,0,54836.0,64.4
+S0422,2025,A48,Jumla,2451,0.48,no,5493,Red Delicious,C,2025-09-18,2025-09-19,1,yes,trader came to farm,local trader,farm gate,yes,cooperative notice,none,0,1505,38,1467,39.0,62.1,57213.0,0,0,0,0,57213.0,39.0
+S0423,2025,A56,Mustang,2841,0.37,yes,5035,Local,B,2025-08-30,2025-09-19,20,no,,wholesaler,Pokhara wholesale,yes,phone call,none,0,1007,82,925,53.6,61.2,49580.0,10921,3338,3239,0,32082.0,34.7
+S0424,2025,A13,Manang,3342,0.22,yes,2680,Golden Delicious,C,2025-09-16,2025-09-20,4,yes,needed cash,local trader,farm gate,yes,phone call,none,0,684,23,661,32.2,51.0,21284.0,0,0,0,0,21284.0,32.2
+S0425,2025,A19,Mustang,2666,0.55,no,5331,Fuji,C,2025-09-08,2025-09-20,12,no,,local trader,farm gate,yes,SMS,none,0,2355,106,2249,45.2,69.7,101655.0,0,0,0,0,101655.0,45.2
+S0426,2025,A25,Jumla,2300,0.55,no,6450,Fuji,C,2025-09-10,2025-09-20,10,no,,retailer,district market,no,none,none,0,1979,177,1802,55.9,62.9,100732.0,3942,7356,0,0,89434.0,49.6
+S0427,2025,A33,Jumla,2899,0.23,no,3224,Local,B,2025-09-20,2025-09-20,0,yes,no storage,local trader,farm gate,yes,SMS,none,0,671,21,650,37.2,59.7,24180.0,0,0,0,0,24180.0,37.2
+S0428,2025,A33,Jumla,2899,0.23,no,3224,Red Delicious,A,2025-09-20,2025-09-20,0,yes,no storage,local trader,farm gate,yes,SMS,none,0,994,47,947,53.2,89.0,50380.0,0,0,0,0,50380.0,53.2
+S0429,2025,A39,Jumla,2735,0.74,no,7260,Golden Delicious,B,2025-09-17,2025-09-20,3,yes,needed cash,local trader,farm gate,no,neighbour,none,0,3971,83,3888,41.8,70.5,162518.0,0,0,0,0,162518.0,41.8
+S0430,2025,A52,Manang,3090,0.3,yes,3336,Fuji,B,2025-09-16,2025-09-20,4,yes,trader came to farm,local trader,farm gate,no,none,none,0,712,29,683,50.0,84.6,34150.0,0,0,0,0,34150.0,50.0
+S0431,2025,A11,Jumla,2543,0.22,no,2664,Red Delicious,A,2025-09-19,2025-09-21,2,yes,no storage,local trader,farm gate,no,none,none,0,740,34,706,56.5,94.1,39889.0,0,0,0,0,39889.0,56.5
+S0432,2025,A48,Jumla,2451,0.48,no,5493,Fuji,A,2025-09-18,2025-09-21,3,yes,no storage,wholesaler,Kathmandu wholesale,yes,cooperative notice,none,0,1238,109,1129,87.3,100.7,98562.0,29189,4133,6485,0,58755.0,52.0
+S0433,2025,A59,Mustang,2825,0.9,no,8553,Red Delicious,A,2025-09-03,2025-09-21,18,no,,wholesaler,district market,no,none,none,0,2710,196,2514,82.9,102.2,208411.0,5400,8013,0,0,194998.0,77.6
+S0434,2025,A11,Jumla,2543,0.22,no,2664,Red Delicious,A,2025-09-19,2025-09-22,3,yes,needed cash,local trader,farm gate,no,none,none,0,590,17,573,53.7,98.0,30770.0,0,0,0,0,30770.0,53.7
+S0435,2025,A41,Jumla,2382,0.26,no,3580,Local,A,2025-09-22,2025-09-22,0,yes,trader came to farm,local trader,farm gate,no,trader,none,0,2291,135,2156,39.1,70.0,84300.0,0,0,0,0,84300.0,39.1
+S0436,2025,A04,Jumla,2456,1.04,no,12479,Local,A,2025-09-21,2025-09-23,2,yes,debt repayment,local trader,farm gate,no,trader,none,0,3622,79,3543,42.6,70.5,150932.0,0,0,0,0,150932.0,42.6
+S0437,2025,A09,Mustang,2714,0.45,no,5496,Red Delicious,B,2025-09-06,2025-09-23,17,no,,wholesaler,Kathmandu wholesale,no,none,none,0,1486,133,1353,74.6,80.0,100934.0,25034,5076,6651,0,64173.0,47.4
+S0438,2025,A22,Manang,3470,0.36,no,5251,Red Delicious,B,2025-09-21,2025-09-23,2,yes,trader came to farm,local trader,farm gate,no,trader,none,0,2679,128,2551,50.8,79.5,129591.0,0,0,0,0,129591.0,50.8
+S0439,2025,A30,Mustang,2653,0.82,no,9821,Fuji,A,2025-09-06,2025-09-23,17,no,,retailer,district market,no,none,none,0,2922,218,2704,92.3,100.4,249579.0,5429,9441,0,0,234709.0,86.8
+S0440,2025,A48,Jumla,2451,0.48,no,5493,Golden Delicious,C,2025-09-18,2025-09-23,5,yes,needed cash,local trader,farm gate,yes,cooperative notice,none,0,1568,74,1494,33.6,52.6,50198.0,0,0,0,0,50198.0,33.6
+S0441,2025,A10,Manang,3066,0.24,no,3256,Local,B,2025-09-13,2025-09-24,11,no,,local trader,farm gate,no,trader,traditional,11,1929,112,1817,34.9,58.8,63413.0,0,0,0,637,62776.0,34.5
+S0442,2025,A23,Mustang,2723,0.4,yes,4924,Fuji,C,2025-08-31,2025-09-24,24,no,,cooperative,Pokhara wholesale,no,neighbour,none,0,2469,125,2344,52.5,61.6,123060.0,28167,6613,7777,0,80503.0,34.3
+S0443,2025,A27,Jumla,2400,0.47,yes,4790,Golden Delicious,A,2025-09-17,2025-09-24,7,yes,needed cash,local trader,farm gate,yes,phone call,none,0,1690,77,1613,61.5,89.3,99200.0,0,0,0,0,99200.0,61.5
+S0444,2025,A34,Jumla,2862,0.62,no,9220,Golden Delicious,A,2025-09-22,2025-09-24,2,yes,needed cash,local trader,farm gate,no,neighbour,none,0,2183,90,2093,51.2,96.2,107162.0,0,0,0,0,107162.0,51.2
+S0445,2025,A35,Manang,3494,1.5,yes,14322,Red Delicious,B,2025-09-23,2025-09-24,1,yes,needed cash,local trader,farm gate,yes,cooperative notice,none,0,6406,347,6059,54.3,83.6,329004.0,0,0,0,0,329004.0,54.3
+S0446,2025,A37,Mustang,2850,0.93,no,12519,Golden Delicious,C,2025-08-28,2025-09-24,27,no,,direct consumer,district market,no,none,none,0,2494,168,2326,60.3,55.4,140258.0,4738,6325,0,0,129195.0,55.5
+S0447,2025,A41,Jumla,2382,0.26,no,3580,Red Delicious,B,2025-09-22,2025-09-24,2,yes,needed cash,local trader,farm gate,no,trader,none,0,1289,51,1238,46.2,76.2,57196.0,0,0,0,0,57196.0,46.2
+S0448,2025,A11,Jumla,2543,0.22,no,2664,Red Delicious,B,2025-09-19,2025-09-25,6,yes,trader came to farm,local trader,farm gate,no,none,none,0,744,43,701,49.0,79.8,34349.0,0,0,0,0,34349.0,49.0
+S0449,2025,A26,Jumla,2511,0.44,yes,4129,Red Delicious,B,2025-09-09,2025-09-25,16,no,,local trader,farm gate,no,trader,none,0,1284,62,1222,49.7,80.0,60733.0,0,0,0,0,60733.0,49.7
+S0450,2025,A34,Jumla,2862,0.62,no,9220,Red Delicious,A,2025-09-22,2025-09-25,3,yes,needed cash,local trader,farm gate,no,neighbour,none,0,1883,44,1839,51.8,92.7,95260.0,0,0,0,0,95260.0,51.8
+S0451,2025,A37,Mustang,2850,0.93,no,12519,Fuji,A,2025-08-28,2025-09-25,28,no,,local trader,farm gate,no,none,none,0,4147,113,4034,71.5,107.8,288431.0,0,0,0,0,288431.0,71.5
+S0452,2025,A42,Manang,3192,0.57,no,6052,Golden Delicious,A,2025-09-21,2025-09-25,4,yes,needed cash,local trader,farm gate,no,none,none,0,3622,118,3504,52.6,97.2,184310.0,0,0,0,0,184310.0,52.6
+S0453,2025,A04,Jumla,2456,1.04,no,12479,Red Delicious,B,2025-09-21,2025-09-26,5,yes,debt repayment,local trader,farm gate,no,trader,none,0,5345,226,5119,47.3,76.9,242129.0,0,0,0,0,242129.0,47.3
+S0454,2025,A04,Jumla,2456,1.04,no,12479,Fuji,A,2025-09-21,2025-09-26,5,yes,trader came to farm,local trader,farm gate,no,trader,none,0,3512,139,3373,56.9,98.8,191924.0,0,0,0,0,191924.0,56.9
+S0455,2025,A21,Mustang,2751,0.36,no,4611,Golden Delicious,B,2025-09-07,2025-09-26,19,no,,direct consumer,district market,no,trader,none,0,2504,150,2354,79.8,71.5,187849.0,4980,7923,0,0,174946.0,74.3
+S0456,2025,A28,Jumla,2717,0.65,yes,9441,Golden Delicious,B,2025-09-11,2025-09-26,15,no,,local trader,farm gate,yes,cooperative notice,none,0,2052,92,1960,45.5,71.6,89180.0,0,0,0,0,89180.0,45.5
+S0457,2025,A34,Jumla,2862,0.62,no,9220,Local,B,2025-09-22,2025-09-26,4,yes,fear of price fall,local trader,farm gate,no,neighbour,none,0,2222,107,2115,32.0,58.0,67680.0,0,0,0,0,67680.0,32.0
+S0458,2025,A20,Manang,3290,0.37,no,3591,Local,A,2025-09-21,2025-09-27,6,yes,no storage,wholesaler,Kathmandu wholesale,yes,SMS,none,0,2064,176,1888,80.9,82.3,152739.0,49342,7843,10019,0,85535.0,45.3
+S0459,2025,A49,Mustang,2739,0.3,no,4428,Local,B,2025-08-30,2025-09-27,28,no,,local trader,farm gate,no,neighbour,none,0,2619,92,2527,40.7,63.4,102849.0,0,0,0,0,102849.0,40.7
+S0460,2025,A58,Manang,3374,0.37,no,4691,Fuji,B,2025-09-25,2025-09-27,2,yes,no storage,local trader,farm gate,no,trader,none,0,1348,28,1320,51.7,84.8,68244.0,0,0,0,0,68244.0,51.7
+S0461,2025,A58,Manang,3374,0.37,no,4691,Fuji,B,2025-09-25,2025-09-27,2,yes,no storage,local trader,farm gate,no,trader,none,0,2111,48,2063,49.8,83.4,102737.0,0,0,0,0,102737.0,49.8
+S0462,2025,A25,Jumla,2300,0.55,no,6450,Local,B,2025-09-10,2025-09-28,18,no,,wholesaler,district market,no,none,none,0,1905,131,1774,44.4,57.1,78766.0,3810,7280,0,0,67676.0,38.1
+S0463,2025,A12,Jumla,2782,0.39,no,5345,Golden Delicious,C,2025-09-18,2025-09-29,11,no,,retailer,district market,no,trader,none,0,1043,59,984,52.5,57.0,51660.0,2045,3338,0,0,46277.0,47.0
+S0464,2025,A48,Jumla,2451,0.48,no,5493,Red Delicious,B,2025-09-18,2025-09-29,11,no,,local trader,farm gate,yes,cooperative notice,none,0,1182,39,1143,53.5,80.6,61150.0,0,0,0,0,61150.0,53.5
+S0465,2025,A09,Mustang,2714,0.45,no,5496,Fuji,B,2025-09-06,2025-09-30,24,no,,wholesaler,district market,no,none,none,0,1623,127,1496,66.3,82.5,99185.0,3082,4632,0,0,91471.0,61.1
+S0466,2025,A29,Manang,3224,0.28,yes,2927,Golden Delicious,B,2025-09-27,2025-09-30,3,yes,debt repayment,cooperative,Pokhara wholesale,yes,phone call,none,0,1252,80,1172,63.1,67.2,73953.0,20366,3321,4740,0,45526.0,38.8
+S0467,2025,A06,Mustang,2684,0.27,no,3120,Local,B,2025-09-06,2025-10-01,25,no,,direct consumer,district market,yes,phone call,none,0,1634,92,1542,74.1,62.6,114262.0,3392,5989,0,0,104881.0,68.0
+S0468,2025,A14,Jumla,2826,0.37,no,5191,Golden Delicious,B,2025-09-21,2025-10-01,10,no,,wholesaler,district market,no,neighbour,none,0,3236,231,3005,64.5,72.7,193822.0,6459,8966,0,0,178397.0,59.4
+S0469,2025,A15,Jumla,2466,0.75,yes,7655,Red Delicious,A,2025-09-14,2025-10-02,18,no,,local trader,farm gate,no,neighbour,none,0,1880,94,1786,62.1,100.6,110911.0,0,0,0,0,110911.0,62.1
+S0470,2025,A20,Manang,3290,0.37,no,3591,Golden Delicious,C,2025-09-21,2025-10-02,11,no,,local trader,farm gate,yes,SMS,none,0,1527,45,1482,33.7,52.9,49943.0,0,0,0,0,49943.0,33.7
+S0471,2025,A29,Manang,3224,0.28,yes,2927,Golden Delicious,A,2025-09-27,2025-10-02,5,yes,no storage,local trader,farm gate,yes,phone call,none,0,1675,59,1616,59.8,90.6,96637.0,0,0,0,0,96637.0,59.8
+S0472,2025,A51,Manang,3248,0.47,yes,6931,Fuji,A,2025-09-26,2025-10-02,6,yes,no storage,cooperative,Pokhara wholesale,yes,phone call,none,0,2375,127,2248,97.9,106.9,220079.0,39413,9411,13951,0,157304.0,70.0
+S0473,2025,A55,Mustang,2634,0.53,no,6855,Local,B,2025-09-03,2025-10-02,29,no,,wholesaler,Kathmandu wholesale,no,trader,none,0,3090,261,2829,52.4,62.1,148240.0,54657,9820,9715,0,74048.0,26.2
+S0474,2025,A46,Jumla,2813,0.63,no,6883,Local,A,2025-09-22,2025-10-03,11,no,,retailer,district market,yes,phone call,none,0,2117,140,1977,79.1,75.1,156381.0,4508,5346,0,0,146527.0,74.1
+S0475,2025,A30,Mustang,2653,0.82,no,9821,Red Delicious,C,2025-09-06,2025-10-04,28,no,,local trader,farm gate,no,none,none,0,3294,168,3126,40.1,62.8,125353.0,0,0,0,0,125353.0,40.1
+S0476,2025,A10,Manang,3066,0.24,no,3256,Fuji,B,2025-09-13,2025-10-06,23,no,,wholesaler,Pokhara wholesale,no,trader,traditional,23,1327,117,1210,56.4,79.8,68244.0,21408,5171,4491,916,36258.0,30.0
+S0477,2025,A22,Manang,3470,0.36,no,5251,Golden Delicious,C,2025-09-21,2025-10-06,15,no,,local trader,farm gate,no,trader,none,0,2572,121,2451,39.5,59.5,96814.0,0,0,0,0,96814.0,39.5
+S0478,2025,A14,Jumla,2826,0.37,no,5191,Local,B,2025-09-21,2025-10-07,16,no,,local trader,farm gate,no,neighbour,none,0,1955,58,1897,37.3,58.7,70758.0,0,0,0,0,70758.0,37.3
+S0479,2025,A24,Mustang,2614,0.67,no,7542,Red Delicious,B,2025-08-20,2025-10-07,48,no,,local trader,farm gate,yes,phone call,cold store,48,3014,118,2896,49.0,77.2,141904.0,0,0,0,17361,124543.0,43.0
+S0480,2025,A03,Jumla,2364,0.2,yes,2716,Fuji,C,2025-09-13,2025-10-08,25,no,,wholesaler,Kathmandu wholesale,no,trader,none,0,1391,123,1268,60.8,71.1,77094.0,37351,5258,5074,0,29411.0,23.2
+S0481,2025,A12,Jumla,2782,0.39,no,5345,Red Delicious,C,2025-09-18,2025-10-08,20,no,,wholesaler,Kathmandu wholesale,no,trader,none,0,1084,93,991,50.4,65.7,49946.0,27236,4057,3278,0,15375.0,15.5
+S0482,2025,A42,Manang,3192,0.57,no,6052,Golden Delicious,C,2025-09-21,2025-10-08,17,no,,wholesaler,district market,no,none,none,0,2430,208,2222,44.6,54.4,99101.0,4859,9431,0,0,84811.0,38.2
+S0483,2025,A43,Mustang,2886,0.13,yes,1708,Golden Delicious,B,2025-08-30,2025-10-08,39,no,,cooperative,Pokhara wholesale,yes,SMS,traditional,39,773,119,654,71.0,75.1,46434.0,10197,2125,3293,904,29915.0,45.7
+S0484,2025,A02,Jumla,2621,0.56,no,7648,Red Delicious,C,2025-09-12,2025-10-09,27,no,,wholesaler,Pokhara wholesale,no,trader,none,0,2320,166,2154,49.5,60.3,106623.0,42501,6629,6890,0,50603.0,23.5
+S0485,2025,A38,Jumla,2559,0.6,no,6102,Fuji,B,2025-09-12,2025-10-09,27,no,,wholesaler,Pokhara wholesale,yes,cooperative notice,none,0,2279,120,2159,77.7,86.1,167754.0,48970,7295,10625,0,100864.0,46.7
+S0486,2025,A52,Manang,3090,0.3,yes,3336,Red Delicious,B,2025-09-16,2025-10-09,23,no,,retailer,district market,no,none,none,0,1001,78,923,74.3,77.1,68579.0,1970,3520,0,0,63089.0,68.4
+S0487,2025,A40,Jumla,2636,1.05,no,11798,Red Delicious,C,2025-09-16,2025-10-11,25,no,,wholesaler,Pokhara wholesale,yes,SMS,none,0,6639,537,6102,51.1,59.3,311812.0,135321,22198,20355,0,133938.0,21.9
+S0488,2025,A11,Jumla,2543,0.22,no,2664,Fuji,A,2025-09-19,2025-10-12,23,no,,local trader,farm gate,no,none,none,0,590,23,567,63.2,103.2,35834.0,0,0,0,0,35834.0,63.2
+S0489,2025,A52,Manang,3090,0.3,yes,3336,Fuji,B,2025-09-16,2025-10-12,26,no,,cooperative,Kathmandu wholesale,no,none,none,0,749,43,706,77.1,87.0,54433.0,15082,2302,3465,0,33584.0,47.6
+S0490,2025,A57,Manang,3003,0.97,no,9361,Fuji,A,2025-09-17,2025-10-12,25,no,,wholesaler,Pokhara wholesale,no,none,traditional,25,1834,153,1681,85.2,109.3,143221.0,26445,4969,9375,1376,101056.0,60.1
+S0491,2025,A35,Manang,3494,1.5,yes,14322,Fuji,B,2025-09-23,2025-10-13,20,no,,cooperative,Pokhara wholesale,yes,cooperative notice,none,0,7916,683,7233,75.9,84.0,548985.0,136368,23064,36049,0,353504.0,48.9
+S0492,2025,A51,Manang,3248,0.47,yes,6931,Red Delicious,A,2025-09-26,2025-10-13,17,no,,cooperative,Kathmandu wholesale,yes,phone call,none,0,1662,112,1550,94.2,94.1,146010.0,34233,6489,9394,0,95894.0,61.9
+S0493,2025,A57,Manang,3003,0.97,no,9361,Fuji,B,2025-09-17,2025-10-13,26,no,,direct consumer,district market,no,none,traditional,26,2341,356,1985,101.7,88.1,201874.0,4281,7444,0,1826,188323.0,94.9
+S0494,2025,A57,Manang,3003,0.97,no,9361,Red Delicious,B,2025-09-17,2025-10-15,28,no,,direct consumer,district market,no,none,none,0,2083,111,1972,99.9,77.3,197003.0,4389,7290,0,0,185324.0,94.0
+S0495,2025,A17,Jumla,2577,0.26,no,3439,Red Delicious,B,2025-09-11,2025-10-17,36,no,,wholesaler,Kathmandu wholesale,no,trader,cold store,36,628,39,589,67.0,78.6,39463.0,16944,1903,2525,2713,15378.0,26.1
+S0496,2025,A34,Jumla,2862,0.62,no,9220,Fuji,A,2025-09-22,2025-10-18,26,no,,local trader,farm gate,no,neighbour,none,0,2932,85,2847,65.2,111.8,185624.0,0,0,0,0,185624.0,65.2
+S0497,2025,A39,Jumla,2735,0.74,no,7260,Golden Delicious,B,2025-09-17,2025-10-19,32,no,,local trader,farm gate,no,neighbour,traditional,32,3289,245,3044,47.0,77.3,143068.0,0,0,0,3157,139911.0,46.0
+S0498,2025,A51,Manang,3248,0.47,yes,6931,Fuji,B,2025-09-26,2025-10-19,23,no,,wholesaler,Kathmandu wholesale,yes,phone call,none,0,2894,199,2695,79.6,93.9,214522.0,69837,10775,13822,0,120088.0,44.6
+S0499,2025,A58,Manang,3374,0.37,no,4691,Local,A,2025-09-25,2025-10-21,26,no,,direct consumer,district market,no,trader,none,0,1232,63,1169,82.2,75.2,96092.0,2697,4433,0,0,88962.0,76.1
+S0500,2025,A32,Jumla,2743,1.21,no,12621,Red Delicious,B,2025-09-20,2025-10-23,33,no,,local trader,farm gate,no,neighbour,cold store,33,6009,230,5779,45.1,74.9,260633.0,0,0,0,23796,236837.0,41.0
+S0501,2025,A59,Mustang,2825,0.9,no,8553,Local,A,2025-09-03,2025-10-24,51,no,,local trader,farm gate,no,none,traditional,51,1908,238,1670,49.3,79.4,82331.0,0,0,0,2919,79412.0,47.6
+S0502,2025,A33,Jumla,2899,0.23,no,3224,Red Delicious,B,2025-09-20,2025-10-29,39,no,,wholesaler,Kathmandu wholesale,yes,SMS,traditional,39,933,89,844,68.5,77.8,57814.0,25435,3455,3835,1092,23997.0,28.4
+S0503,2025,A57,Manang,3003,0.97,no,9361,Local,A,2025-09-17,2025-10-29,42,no,,wholesaler,Kathmandu wholesale,no,none,traditional,42,3103,382,2721,59.5,76.6,161900.0,72846,8689,11078,3910,65377.0,24.0
+S0504,2025,A24,Mustang,2614,0.67,no,7542,Fuji,B,2025-08-20,2025-11-02,74,no,,direct consumer,district market,yes,phone call,cold store,74,1830,135,1695,123.4,106.2,209163.0,3541,6090,0,16250,183282.0,108.1
+S0505,2025,A46,Jumla,2813,0.63,no,6883,Red Delicious,B,2025-09-22,2025-11-02,41,no,,wholesaler,Pokhara wholesale,yes,phone call,traditional,41,1067,157,910,71.3,84.6,64883.0,21455,4157,4565,1312,33394.0,36.7
+S0506,2025,A46,Jumla,2813,0.63,no,6883,Fuji,A,2025-09-22,2025-11-05,44,no,,local trader,farm gate,yes,phone call,traditional,44,1762,197,1565,77.4,120.9,121131.0,0,0,0,2326,118805.0,75.9
+S0507,2025,A46,Jumla,2813,0.63,no,6883,Golden Delicious,B,2025-09-22,2025-11-06,45,no,,wholesaler,Kathmandu wholesale,yes,phone call,traditional,45,1937,318,1619,76.4,82.9,123692.0,49677,7260,8879,2615,55261.0,34.1
+S0508,2025,A13,Manang,3342,0.22,yes,2680,Local,B,2025-09-16,2025-11-07,52,no,,local trader,farm gate,yes,phone call,cold store,52,642,21,621,44.0,70.9,27324.0,0,0,0,4006,23318.0,37.5
+S0509,2025,A50,Jumla,2637,0.23,yes,2620,Red Delicious,A,2025-09-07,2025-11-08,62,no,,local trader,farm gate,yes,SMS,cold store,62,1109,47,1062,68.7,104.5,72959.0,0,0,0,8251,64708.0,60.9
+S0510,2025,A01,Mustang,2935,0.4,no,3973,Red Delicious,B,2025-09-08,2025-11-12,65,no,,wholesaler,district market,no,trader,cold store,65,2541,158,2383,69.5,84.3,165618.0,5337,9453,0,19820,131008.0,55.0
+S0511,2025,A33,Jumla,2899,0.23,no,3224,Local,A,2025-09-20,2025-11-14,55,no,,local trader,farm gate,yes,SMS,traditional,55,626,87,539,55.4,79.7,29861.0,0,0,0,1033,28828.0,53.5
+S0512,2025,A32,Jumla,2743,1.21,no,12621,Fuji,A,2025-09-20,2025-11-17,58,no,,local trader,farm gate,no,neighbour,cold store,58,6612,157,6455,81.6,126.2,526728.0,0,0,0,46020,480708.0,74.5
+S0513,2025,A03,Jumla,2364,0.2,yes,2716,Local,A,2025-09-13,2025-11-20,68,no,,local trader,farm gate,no,trader,cold store,68,1325,38,1287,48.8,80.2,62806.0,0,0,0,10812,51994.0,40.4
+S0514,2025,A50,Jumla,2637,0.23,yes,2620,Red Delicious,A,2025-09-07,2025-11-21,75,no,,wholesaler,Kathmandu wholesale,yes,SMS,cold store,75,861,53,808,97.1,104.4,78457.0,24517,2450,5016,7749,38725.0,47.9
+S0515,2025,A49,Mustang,2739,0.3,no,4428,Red Delicious,B,2025-08-30,2025-11-24,86,no,,local trader,farm gate,no,neighbour,cold store,86,1809,84,1725,51.5,89.7,88838.0,0,0,0,18669,70169.0,40.7
+S0516,2025,A13,Manang,3342,0.22,yes,2680,Red Delicious,B,2025-09-16,2025-12-01,76,no,,cooperative,Kathmandu wholesale,yes,phone call,cold store,76,509,28,481,102.5,106.8,49302.0,11592,1562,3130,4642,28376.0,59.0
+S0517,2025,A13,Manang,3342,0.22,yes,2680,Local,B,2025-09-16,2025-12-08,83,no,,cooperative,Pokhara wholesale,yes,phone call,cold store,83,845,60,785,71.0,79.2,55735.0,13432,2604,3600,8416,27683.0,35.3
+S0518,2025,A17,Jumla,2577,0.26,no,3439,Red Delicious,B,2025-09-11,2025-12-12,92,no,,wholesaler,Pokhara wholesale,no,trader,cold store,92,927,63,864,85.5,97.7,73872.0,19630,3097,4756,10234,36155.0,41.8
+S0519,2025,A12,Jumla,2782,0.39,no,5345,Local,B,2025-09-18,2025-12-14,87,no,,retailer,district market,no,trader,cold store,87,1652,111,1541,64.7,74.1,99703.0,3333,4854,0,17247,74269.0,48.2
+S0520,2025,A12,Jumla,2782,0.39,no,5345,Golden Delicious,A,2025-09-18,2025-12-31,104,no,,local trader,farm gate,no,trader,cold store,104,1566,47,1519,69.2,112.9,105115.0,0,0,0,19544,85571.0,56.3
+S0521,2025,A40,Jumla,2636,1.05,no,11798,Fuji,A,2025-09-16,2026-01-06,112,no,,retailer,district market,yes,SMS,cold store,112,5159,405,4754,129.2,133.3,614217.0,9952,13639,0,69337,521289.0,109.7
+S0393,2025,A30,Mustang,2653,0.82,no,9821,Local,B,2025-09-06,2025-09-11,5,yes,trader came to farm,local trader,farm gate,no,none,none,0,1748,43,1705,33.9,56.5,57800.0,0,0,0,0,57800.0,33.9
